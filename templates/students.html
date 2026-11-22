@@ -1,0 +1,182 @@
+{% extends "base.html" %}
+
+{% block title %}Students Directory - Higher Education System{% endblock %}
+
+{% block content %}
+<div class="container-fluid px-lg-4 py-4">
+    <!-- Top Header -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-2 border-bottom">
+        <div>
+            <h3 class="fw-bold text-dark mb-0">Master Student Directory</h3>
+            <p class="text-muted small mb-0">Complete register of student intentions stored in master table <code>all_students</code></p>
+        </div>
+        <div>
+            <a href="{{ url_for('student.register') }}" class="btn btn-primary btn-sm">
+                <i class="bi bi-person-plus me-1"></i> New Student Registration
+            </a>
+        </div>
+    </div>
+
+    <!-- Student Table Card -->
+    <div class="card-custom">
+        <div class="card-header-custom flex-wrap gap-2">
+            <div>
+                <i class="bi bi-people-fill text-primary me-2"></i>
+                <span class="fw-bold">All Registered Students</span>
+                <span class="badge bg-primary ms-2">{{ data.total_records }} Records</span>
+            </div>
+
+            <!-- Search and Filter -->
+            <form method="GET" action="{{ url_for('admin.students_list') }}" class="d-flex flex-wrap gap-2 align-items-center">
+                <div class="input-group input-group-sm" style="width: 240px;">
+                    <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+                    <input type="text" class="form-control" name="search" placeholder="Search ID, Name, College, District" value="{{ search }}">
+                </div>
+
+                <select class="form-select form-select-sm" name="decision" style="width: 150px;" onchange="this.form.submit()">
+                    <option value="" {% if not decision %}selected{% endif %}>All Decisions</option>
+                    <option value="Yes" {% if decision == 'Yes' %}selected{% endif %}>Continue (Yes)</option>
+                    <option value="No" {% if decision == 'No' %}selected{% endif %}>Not Continue (No)</option>
+                    <option value="Not Sure" {% if decision == 'Not Sure' %}selected{% endif %}>Not Sure</option>
+                </select>
+
+                <select class="form-select form-select-sm" name="sort_by" style="width: 130px;" onchange="this.form.submit()">
+                    <option value="created_at" {% if sort_by == 'created_at' %}selected{% endif %}>Date Added</option>
+                    <option value="student_id" {% if sort_by == 'student_id' %}selected{% endif %}>Student ID</option>
+                    <option value="student_name" {% if sort_by == 'student_name' %}selected{% endif %}>Student Name</option>
+                    <option value="graduation_year" {% if sort_by == 'graduation_year' %}selected{% endif %}>Graduation</option>
+                </select>
+
+                <select class="form-select form-select-sm" name="sort_dir" style="width: 90px;" onchange="this.form.submit()">
+                    <option value="DESC" {% if sort_dir == 'DESC' %}selected{% endif %}>DESC</option>
+                    <option value="ASC" {% if sort_dir == 'ASC' %}selected{% endif %}>ASC</option>
+                </select>
+
+                <button type="submit" class="btn btn-sm btn-primary">Filter</button>
+                {% if search or decision %}
+                <a href="{{ url_for('admin.students_list') }}" class="btn btn-sm btn-outline-secondary">Reset</a>
+                {% endif %}
+            </form>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table table-hover table-custom align-middle">
+                <thead>
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Student Name</th>
+                        <th>Age / Gender</th>
+                        <th>Current Qualification</th>
+                        <th>College / District</th>
+                        <th>Graduation</th>
+                        <th>Decision</th>
+                        <th class="text-end">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for student in data.students %}
+                    <tr>
+                        <td>
+                            <strong class="text-primary">{{ student.student_id }}</strong>
+                        </td>
+                        <td>
+                            <div class="fw-bold">{{ student.student_name }}</div>
+                            <small class="text-muted">{{ student.email }} &bull; {{ student.mobile_number }}</small>
+                        </td>
+                        <td>{{ student.age }} yrs / {{ student.gender }}</td>
+                        <td>{{ student.current_qualification }}</td>
+                        <td>
+                            <div class="text-truncate" style="max-width: 250px;" title="{{ student.college_name }}">
+                                {{ student.college_name }}
+                            </div>
+                            <small class="text-muted">{{ student.district }}, {{ student.state }}</small>
+                        </td>
+                        <td>{{ student.graduation_year }}</td>
+                        <td>
+                            {% if student.higher_education_decision == 'Yes' %}
+                            <span class="badge-decision-yes"><i class="bi bi-check-circle me-1"></i> Yes</span>
+                            {% elif student.higher_education_decision == 'No' %}
+                            <span class="badge-decision-no"><i class="bi bi-x-circle me-1"></i> No</span>
+                            {% else %}
+                            <span class="badge-decision-notsure"><i class="bi bi-question-diamond me-1"></i> Not Sure</span>
+                            {% endif %}
+                        </td>
+                        <td class="text-end">
+                            <div class="btn-group btn-group-sm">
+                                <a href="{{ url_for('admin.view_student', student_id=student.student_id) }}" class="btn btn-outline-primary" title="View Full Profile">
+                                    <i class="bi bi-eye"></i>
+                                </a>
+                                <a href="{{ url_for('counselling.counselling_view', student_id=student.student_id) }}" class="btn btn-outline-success" title="View Counselling">
+                                    <i class="bi bi-chat-heart"></i>
+                                </a>
+                                <a href="{{ url_for('admin.download_student_pdf', student_id=student.student_id) }}" class="btn btn-outline-secondary" title="Download PDF">
+                                    <i class="bi bi-file-earmark-pdf"></i>
+                                </a>
+                                <button type="button" class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#delModal{{ student.student_id }}" title="Delete Record">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </div>
+
+                            <!-- Delete Modal -->
+                            <div class="modal fade" id="delModal{{ student.student_id }}" tabindex="-1" aria-hidden="true">
+                                <div class="modal-dialog modal-dialog-centered">
+                                    <div class="modal-content">
+                                        <div class="modal-header">
+                                            <h5 class="modal-title text-danger"><i class="bi bi-exclamation-triangle-fill me-2"></i> Delete Student Record</h5>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                        </div>
+                                        <div class="modal-body text-start">
+                                            Confirm deletion of <strong>{{ student.student_id }} ({{ student.student_name }})</strong>?<br/>
+                                            This will remove the master record and refresh all separated datasets.
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-sm btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                                            <form action="{{ url_for('admin.delete_student', student_id=student.student_id) }}" method="POST">
+                                                <button type="submit" class="btn btn-sm btn-danger">Confirm Delete</button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                    {% else %}
+                    <tr>
+                        <td colspan="8" class="text-center py-4 text-muted">
+                            <i class="bi bi-inbox fs-2 d-block mb-2"></i>
+                            No students matching the query.
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Pagination -->
+        {% if data.total_pages > 1 %}
+        <div class="d-flex justify-content-between align-items-center p-3 border-top">
+            <span class="small text-muted">
+                Page <strong>{{ data.current_page }}</strong> of <strong>{{ data.total_pages }}</strong> ({{ data.total_records }} students)
+            </span>
+            <nav aria-label="Page navigation">
+                <ul class="pagination pagination-sm mb-0">
+                    <li class="page-item {% if data.current_page <= 1 %}disabled{% endif %}">
+                        <a class="page-link" href="{{ url_for('admin.students_list', page=data.current_page - 1, search=search, decision=decision, sort_by=sort_by, sort_dir=sort_dir) }}">Previous</a>
+                    </li>
+                    {% for p in range(1, data.total_pages + 1) %}
+                        {% if p >= data.current_page - 2 and p <= data.current_page + 2 %}
+                        <li class="page-item {% if p == data.current_page %}active{% endif %}">
+                            <a class="page-link" href="{{ url_for('admin.students_list', page=p, search=search, decision=decision, sort_by=sort_by, sort_dir=sort_dir) }}">{{ p }}</a>
+                        </li>
+                        {% endif %}
+                    {% endfor %}
+                    <li class="page-item {% if data.current_page >= data.total_pages %}disabled{% endif %}">
+                        <a class="page-link" href="{{ url_for('admin.students_list', page=data.current_page + 1, search=search, decision=decision, sort_by=sort_by, sort_dir=sort_dir) }}">Next</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

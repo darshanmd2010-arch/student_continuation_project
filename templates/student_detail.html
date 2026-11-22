@@ -1,0 +1,228 @@
+{% extends "base.html" %}
+
+{% block title %}Student Record - {{ student.student_id }}{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <!-- Top Nav -->
+    <div class="d-flex justify-content-between align-items-center mb-4 pb-2 border-bottom">
+        <div>
+            <a href="{{ url_for('admin.students_list') }}" class="btn btn-outline-secondary btn-sm mb-2">
+                <i class="bi bi-arrow-left me-1"></i> Back to Directory
+            </a>
+            <h3 class="fw-bold text-dark mb-0">Student Profile Dossier</h3>
+            <span class="text-muted small">Registered on {{ student.created_at }}</span>
+        </div>
+        <div class="d-flex gap-2">
+            <a href="{{ url_for('counselling.print_counselling', student_id=student.student_id) }}" target="_blank" class="btn btn-outline-primary btn-sm">
+                <i class="bi bi-printer me-1"></i> Print Letter
+            </a>
+            <a href="{{ url_for('admin.download_student_pdf', student_id=student.student_id) }}" class="btn btn-primary btn-sm">
+                <i class="bi bi-file-earmark-pdf me-1"></i> Download PDF
+            </a>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <!-- Student Information Card -->
+        <div class="col-lg-5">
+            <div class="card-custom p-4">
+                <div class="text-center pb-3 border-bottom mb-3">
+                    <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-2" style="width: 70px; height: 70px;">
+                        <i class="bi bi-person-fill fs-2"></i>
+                    </div>
+                    <h4 class="fw-bold mb-0 text-dark">{{ student.student_name }}</h4>
+                    <span class="badge bg-light text-primary border px-3 py-1 fs-6 mt-1">{{ student.student_id }}</span>
+                    <div class="mt-2">
+                        {% if student.higher_education_decision == 'Yes' %}
+                        <span class="badge-decision-yes"><i class="bi bi-check-circle me-1"></i> Continues Higher Education</span>
+                        {% elif student.higher_education_decision == 'No' %}
+                        <span class="badge-decision-no"><i class="bi bi-x-circle me-1"></i> Discontinues Higher Education</span>
+                        {% else %}
+                        <span class="badge-decision-notsure"><i class="bi bi-question-diamond me-1"></i> Undecided / Not Sure</span>
+                        {% endif %}
+                    </div>
+                </div>
+
+                <h6 class="fw-bold text-primary mb-2"><i class="bi bi-info-circle me-1"></i> Demographic & Contact</h6>
+                <ul class="list-group list-group-flush small mb-4">
+                    <li class="list-group-item d-flex justify-content-between px-0">
+                        <span class="text-muted">Age / Gender:</span>
+                        <span class="fw-bold">{{ student.age }} years / {{ student.gender }}</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between px-0">
+                        <span class="text-muted">Email:</span>
+                        <span class="fw-bold text-truncate ms-2">{{ student.email }}</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between px-0">
+                        <span class="text-muted">Mobile Number:</span>
+                        <span class="fw-bold">{{ student.mobile_number }}</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between px-0">
+                        <span class="text-muted">Location:</span>
+                        <span class="fw-bold">{{ student.district }}, {{ student.state }}</span>
+                    </li>
+                    <li class="list-group-item px-0">
+                        <span class="text-muted d-block">Address:</span>
+                        <span class="fw-bold">{{ student.address or 'Not provided' }}</span>
+                    </li>
+                </ul>
+
+                <h6 class="fw-bold text-primary mb-2"><i class="bi bi-mortarboard me-1"></i> Academic Background</h6>
+                <ul class="list-group list-group-flush small">
+                    <li class="list-group-item d-flex justify-content-between px-0">
+                        <span class="text-muted">Current Qualification:</span>
+                        <span class="fw-bold">{{ student.current_qualification }}</span>
+                    </li>
+                    <li class="list-group-item px-0">
+                        <span class="text-muted d-block">College Name:</span>
+                        <span class="fw-bold">{{ student.college_name }}</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between px-0">
+                        <span class="text-muted">Graduation Year:</span>
+                        <span class="fw-bold">{{ student.graduation_year }}</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Decision & Counselling Details Card -->
+        <div class="col-lg-7">
+            <!-- Decision Specific Attributes -->
+            <div class="card-custom p-4 mb-4">
+                <h5 class="fw-bold text-dark border-bottom pb-2 mb-3">
+                    <i class="bi bi-diagram-3-fill text-primary me-2"></i> Survey Decision Details
+                </h5>
+
+                {% if student.higher_education_decision == 'Yes' %}
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <small class="text-muted d-block">Preferred Degree:</small>
+                        <span class="fw-bold">{{ student.pref_degree }}</span>
+                    </div>
+                    <div class="col-md-6">
+                        <small class="text-muted d-block">Preferred Course:</small>
+                        <span class="fw-bold">{{ student.pref_course }}</span>
+                    </div>
+                    <div class="col-md-6">
+                        <small class="text-muted d-block">College Type / Study Mode:</small>
+                        <span class="fw-bold">{{ student.pref_college_type }} / {{ student.pref_study_mode }}</span>
+                    </div>
+                    <div class="col-md-6">
+                        <small class="text-muted d-block">Location / Funding:</small>
+                        <span class="fw-bold">{{ student.pref_location }} (Funding: {{ student.funding_source }})</span>
+                    </div>
+                    <div class="col-md-6">
+                        <small class="text-muted d-block">Admission Status / Target Year:</small>
+                        <span class="fw-bold">{{ student.admission_status }} (Expected: {{ student.expected_admission_year }})</span>
+                    </div>
+                    <div class="col-12">
+                        <small class="text-muted d-block">Continuation Reason:</small>
+                        <p class="small text-dark mb-0 bg-light p-2 rounded border">{{ student.continue_reason or 'Academic career advancement' }}</p>
+                    </div>
+                </div>
+
+                {% elif student.higher_education_decision == 'No' %}
+                <h6 class="fw-bold text-danger mb-2">Identified Discontinuation Reasons:</h6>
+                <div class="mb-3">
+                    {% if student.reasons %}
+                    <div class="d-flex flex-wrap gap-2">
+                        {% for r in student.reasons %}
+                        <span class="badge bg-light text-dark border p-2">
+                            <strong class="text-danger">[{{ r.category }}]</strong> {{ r.reason }}
+                        </span>
+                        {% endfor %}
+                    </div>
+                    {% else %}
+                    <span class="text-muted small">No specific checkboxes recorded.</span>
+                    {% endif %}
+                </div>
+
+                <h6 class="fw-bold text-dark mt-3 mb-2">Diagnostic Survey Questions:</h6>
+                <ul class="list-group list-group-flush small bg-light p-2 rounded border">
+                    <li class="list-group-item bg-transparent d-flex justify-content-between">
+                        <span>Financial problems affecting education:</span>
+                        <strong class="text-{% if student.financial_problems_affecting == 'Yes' %}danger{% else %}success{% endif %}">{{ student.financial_problems_affecting }}</strong>
+                    </li>
+                    <li class="list-group-item bg-transparent d-flex justify-content-between">
+                        <span>Need to work for family:</span>
+                        <strong class="text-{% if student.need_to_work_for_family == 'Yes' %}danger{% else %}success{% endif %}">{{ student.need_to_work_for_family }}</strong>
+                    </li>
+                    <li class="list-group-item bg-transparent d-flex justify-content-between">
+                        <span>Interested if financial aid provided:</span>
+                        <strong class="text-primary">{{ student.interested_if_financial_aid }}</strong>
+                    </li>
+                    <li class="list-group-item bg-transparent d-flex justify-content-between">
+                        <span>Would continue if scholarship received:</span>
+                        <strong class="text-success">{{ student.would_continue_if_scholarship }}</strong>
+                    </li>
+                    {% if student.support_encouraging_continuation %}
+                    <li class="list-group-item bg-transparent">
+                        <span class="text-muted d-block">Requested Encouraging Support:</span>
+                        <span class="fw-bold">{{ student.support_encouraging_continuation }}</span>
+                    </li>
+                    {% endif %}
+                </ul>
+
+                {% else %}
+                <div class="bg-light p-3 rounded border">
+                    <small class="text-muted d-block">Uncertainty Reasons:</small>
+                    <p class="small fw-bold mb-2">{{ student.not_sure_uncertainty_reasons or 'Evaluating career alternatives' }}</p>
+
+                    <div class="row g-2 small">
+                        <div class="col-6">
+                            <span>Financial Difficulties:</span>
+                            <strong>{{ student.not_sure_financial_difficulties }}</strong>
+                        </div>
+                        <div class="col-6">
+                            <span>Career Guidance Available:</span>
+                            <strong>{{ student.not_sure_career_guidance }}</strong>
+                        </div>
+                        <div class="col-6">
+                            <span>Interest With Support:</span>
+                            <strong>{{ student.not_sure_interest_with_support }}</strong>
+                        </div>
+                    </div>
+                </div>
+                {% endif %}
+            </div>
+
+            <!-- AI Counselling Recommendations Section -->
+            <div class="card-custom p-4 border-2 border-primary">
+                <div class="d-flex align-items-center mb-3">
+                    <i class="bi bi-chat-heart-fill text-primary fs-4 me-2"></i>
+                    <h5 class="fw-bold text-primary mb-0">Personalized AI Counselling Advisory</h5>
+                </div>
+
+                <p class="small text-dark lh-base bg-light p-3 rounded border mb-3">
+                    {{ counselling.personalized_text }}
+                </p>
+
+                <h6 class="fw-bold text-secondary mb-2">Prescribed Recommendations:</h6>
+                <div class="row g-2 mb-3">
+                    {% for rec in counselling.recommendations %}
+                    <div class="col-12">
+                        <div class="p-3 bg-white rounded border d-flex gap-2">
+                            <i class="bi {{ rec.icon }} fs-5 text-primary mt-1"></i>
+                            <div>
+                                <strong class="small text-dark">{{ rec.title }}</strong>
+                                <p class="text-muted small mb-0">{{ rec.details }}</p>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+
+                {% if counselling.action_items %}
+                <h6 class="fw-bold text-secondary mb-2">Immediate Action Checklist:</h6>
+                <ul class="small text-muted ps-3 mb-0">
+                    {% for act in counselling.action_items %}
+                    <li>{{ act }}</li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,163 @@
+{% extends "base.html" %}
+
+{% block title %}Reports & Dataset Export Hub{% endblock %}
+
+{% block content %}
+<div class="container-fluid px-lg-4 py-4">
+    <!-- Header -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-2 border-bottom">
+        <div>
+            <h3 class="fw-bold text-dark mb-0">Reports & Dataset Export Management</h3>
+            <p class="text-muted small mb-0">Automatic CSV dataset separation and PDF counselling report generation</p>
+        </div>
+        <div>
+            <form action="{{ url_for('admin.refresh_datasets') }}" method="POST" class="d-inline">
+                <button type="submit" class="btn btn-primary btn-sm">
+                    <i class="bi bi-arrow-repeat me-1"></i> Force Regenerate All CSVs from MySQL
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 4 Separated Datasets Cards -->
+    <div class="row g-4 mb-4">
+        <!-- Dataset 1: all_students.csv -->
+        <div class="col-md-6 col-xl-3">
+            <div class="card-custom p-4 h-100 border-top border-4 border-primary">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-primary">Dataset 1</span>
+                    <i class="bi bi-file-earmark-spreadsheet-fill fs-3 text-primary"></i>
+                </div>
+                <h5 class="fw-bold text-dark mb-1">all_students.csv</h5>
+                <p class="small text-muted mb-3">Contains ALL registered students stored in the master database.</p>
+                <div class="mb-3 small">
+                    <span class="text-muted">Total Records:</span> <strong>{{ datasets['all']['count'] }}</strong><br/>
+                    <span class="text-muted">File Size:</span> <strong>{{ (datasets['all']['size'] / 1024)|round(1) }} KB</strong>
+                </div>
+                <a href="{{ url_for('admin.export_csv', dataset_type='all') }}" class="btn btn-outline-primary btn-sm w-100 fw-bold">
+                    <i class="bi bi-download me-1"></i> Download All Students CSV
+                </a>
+            </div>
+        </div>
+
+        <!-- Dataset 2: continue_students.csv -->
+        <div class="col-md-6 col-xl-3">
+            <div class="card-custom p-4 h-100 border-top border-4 border-success">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-success">Dataset 2</span>
+                    <i class="bi bi-file-earmark-spreadsheet-fill fs-3 text-success"></i>
+                </div>
+                <h5 class="fw-bold text-dark mb-1">continue_students.csv</h5>
+                <p class="small text-muted mb-3">Contains only students who selected YES, with preferred degree & goals.</p>
+                <div class="mb-3 small">
+                    <span class="text-muted">Continuing Students:</span> <strong>{{ datasets['continue']['count'] }}</strong><br/>
+                    <span class="text-muted">File Size:</span> <strong>{{ (datasets['continue']['size'] / 1024)|round(1) }} KB</strong>
+                </div>
+                <a href="{{ url_for('admin.export_csv', dataset_type='continue') }}" class="btn btn-outline-success btn-sm w-100 fw-bold">
+                    <i class="bi bi-download me-1"></i> Download Continue CSV
+                </a>
+            </div>
+        </div>
+
+        <!-- Dataset 3: not_continue_students.csv -->
+        <div class="col-md-6 col-xl-3">
+            <div class="card-custom p-4 h-100 border-top border-4 border-danger">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-danger">Dataset 3</span>
+                    <i class="bi bi-file-earmark-spreadsheet-fill fs-3 text-danger"></i>
+                </div>
+                <h5 class="fw-bold text-dark mb-1">not_continue_students.csv</h5>
+                <p class="small text-muted mb-3">Contains only students who selected NO, including all aggregated reasons.</p>
+                <div class="mb-3 small">
+                    <span class="text-muted">Non-Continuing:</span> <strong>{{ datasets['not_continue']['count'] }}</strong><br/>
+                    <span class="text-muted">File Size:</span> <strong>{{ (datasets['not_continue']['size'] / 1024)|round(1) }} KB</strong>
+                </div>
+                <a href="{{ url_for('admin.export_csv', dataset_type='not_continue') }}" class="btn btn-outline-danger btn-sm w-100 fw-bold">
+                    <i class="bi bi-download me-1"></i> Download Not Continue CSV
+                </a>
+            </div>
+        </div>
+
+        <!-- Dataset 4: not_sure_students.csv -->
+        <div class="col-md-6 col-xl-3">
+            <div class="card-custom p-4 h-100 border-top border-4 border-warning">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-warning text-dark">Dataset 4</span>
+                    <i class="bi bi-file-earmark-spreadsheet-fill fs-3 text-warning"></i>
+                </div>
+                <h5 class="fw-bold text-dark mb-1">not_sure_students.csv</h5>
+                <p class="small text-muted mb-3">Contains only students who selected NOT SURE with uncertainty reasons.</p>
+                <div class="mb-3 small">
+                    <span class="text-muted">Undecided Students:</span> <strong>{{ datasets['not_sure']['count'] }}</strong><br/>
+                    <span class="text-muted">File Size:</span> <strong>{{ (datasets['not_sure']['size'] / 1024)|round(1) }} KB</strong>
+                </div>
+                <a href="{{ url_for('admin.export_csv', dataset_type='not_sure') }}" class="btn btn-outline-warning text-dark btn-sm w-100 fw-bold">
+                    <i class="bi bi-download me-1"></i> Download Not Sure CSV
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Institutional Rules Notice -->
+    <div class="alert alert-light border small text-muted mb-4">
+        <i class="bi bi-shield-check text-success me-2"></i>
+        <strong>Database Integrity Protocol:</strong> Every student is first stored permanently in MySQL master table <code>all_students</code>.
+        The 4 CSV datasets are generated dynamically directly from the database and updated whenever a record changes or when re-separation is requested.
+        Duplicate student IDs are prevented by primary key constraints.
+    </div>
+
+    <!-- Student PDF Reports Generator Table -->
+    <div class="card-custom p-4">
+        <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-3">
+            <div>
+                <h5 class="fw-bold text-dark mb-0">
+                    <i class="bi bi-file-earmark-pdf text-danger me-2"></i> Individual Student PDF Reports
+                </h5>
+                <small class="text-muted">Generate official downloadable PDF Counselling Letters</small>
+            </div>
+            <a href="{{ url_for('admin.students_list') }}" class="btn btn-sm btn-outline-primary">
+                View All Students in Directory <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table table-hover table-custom align-middle">
+                <thead>
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Student Name</th>
+                        <th>Current Qualification</th>
+                        <th>College Name</th>
+                        <th>Continuation Decision</th>
+                        <th class="text-end">Download Report</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for student in recent_students %}
+                    <tr>
+                        <td><strong class="text-primary">{{ student.student_id }}</strong></td>
+                        <td>{{ student.student_name }}</td>
+                        <td>{{ student.current_qualification }}</td>
+                        <td>{{ student.college_name }}</td>
+                        <td>
+                            {% if student.higher_education_decision == 'Yes' %}
+                            <span class="badge-decision-yes">Yes</span>
+                            {% elif student.higher_education_decision == 'No' %}
+                            <span class="badge-decision-no">No</span>
+                            {% else %}
+                            <span class="badge-decision-notsure">Not Sure</span>
+                            {% endif %}
+                        </td>
+                        <td class="text-end">
+                            <a href="{{ url_for('admin.download_student_pdf', student_id=student.student_id) }}" class="btn btn-sm btn-outline-danger">
+                                <i class="bi bi-file-earmark-pdf me-1"></i> Download PDF
+                            </a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}

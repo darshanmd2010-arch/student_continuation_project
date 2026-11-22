@@ -1,0 +1,190 @@
+{% extends "base.html" %}
+
+{% block title %}AI-Based Student Counselling & Recommendation Engine{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <!-- Top Bar -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-2 border-bottom">
+        <div>
+            <h3 class="fw-bold text-dark mb-0">AI-Based Student Counselling & Recommendation Advisory</h3>
+            <p class="text-muted small mb-0">Evidence-based personalized academic guidance and barrier resolution</p>
+        </div>
+        {% if student %}
+        <div class="d-flex gap-2 mt-2 mt-md-0">
+            <a href="{{ url_for('counselling.print_counselling', student_id=student.student_id) }}" target="_blank" class="btn btn-outline-primary btn-sm">
+                <i class="bi bi-printer me-1"></i> Print Official Dossier
+            </a>
+            <a href="{{ url_for('counselling.download_pdf', student_id=student.student_id) }}" class="btn btn-primary btn-sm">
+                <i class="bi bi-file-earmark-pdf me-1"></i> Download PDF Report
+            </a>
+        </div>
+        {% endif %}
+    </div>
+
+    <!-- Student Selector Filter Bar -->
+    <div class="card-custom p-3 mb-4 bg-white">
+        <form method="GET" action="{{ url_for('counselling.counselling_view') }}" class="row g-2 align-items-center">
+            <div class="col-md-3">
+                <label class="small fw-bold text-muted mb-0">Select Student for Guidance:</label>
+            </div>
+            <div class="col-md-7">
+                <select name="student_id" class="form-select form-select-sm" onchange="this.form.submit()">
+                    <option value="">-- Choose Registered Student --</option>
+                    {% for s in students_list %}
+                    <option value="{{ s.student_id }}" {% if s.student_id == selected_id %}selected{% endif %}>
+                        {{ s.student_id }} - {{ s.student_name }} ({{ s.current_qualification }}) - Decision: {{ s.higher_education_decision }}
+                    </option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-2">
+                <button type="submit" class="btn btn-primary btn-sm w-100">Load Profile</button>
+            </div>
+        </form>
+    </div>
+
+    {% if student and counselling %}
+    <!-- Student Profile Summary Banner -->
+    <div class="card-custom p-4 mb-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-center border-bottom pb-3 mb-3">
+            <div>
+                <span class="badge bg-primary px-3 py-1 fs-6 mb-1">{{ student.student_id }}</span>
+                <h4 class="fw-bold text-dark mb-0">{{ student.student_name }}</h4>
+                <small class="text-muted">{{ student.college_name }} &bull; {{ student.current_qualification }} (Graduation {{ student.graduation_year }})</small>
+            </div>
+            <div class="text-md-end mt-2 mt-md-0">
+                <span class="small text-muted d-block">Continuation Decision:</span>
+                {% if student.higher_education_decision == 'Yes' %}
+                <span class="badge-decision-yes fs-6"><i class="bi bi-check-circle me-1"></i> Will Continue</span>
+                {% elif student.higher_education_decision == 'No' %}
+                <span class="badge-decision-no fs-6"><i class="bi bi-x-circle me-1"></i> Will Not Continue</span>
+                {% else %}
+                <span class="badge-decision-notsure fs-6"><i class="bi bi-question-diamond me-1"></i> Undecided</span>
+                {% endif %}
+            </div>
+        </div>
+
+        <!-- Student Stated Barriers (If No) -->
+        {% if student.higher_education_decision == 'No' %}
+        <div class="mb-3">
+            <h6 class="fw-bold text-danger mb-2"><i class="bi bi-exclamation-triangle-fill me-1"></i> Student-Reported Discontinuation Reasons:</h6>
+            <div class="d-flex flex-wrap gap-2">
+                {% for r in student.reasons %}
+                <span class="badge bg-light text-dark border p-2">
+                    <strong class="text-danger">[{{ r.category }}]</strong> {{ r.reason }}
+                </span>
+                {% else %}
+                <span class="text-muted small">No specific checkboxes selected.</span>
+                {% endfor %}
+            </div>
+        </div>
+        {% elif student.higher_education_decision == 'Yes' %}
+        <div class="mb-3">
+            <h6 class="fw-bold text-success mb-2"><i class="bi bi-mortarboard-fill me-1"></i> Higher Education Aspirations:</h6>
+            <p class="small text-muted mb-0">
+                Aims to pursue <strong>{{ student.pref_degree }} ({{ student.pref_course }})</strong> via
+                <strong>{{ student.pref_study_mode }}</strong> study mode with <strong>{{ student.funding_source }}</strong> funding.
+            </p>
+        </div>
+        {% endif %}
+    </div>
+
+    <!-- Personalized AI Narrative Card -->
+    <div class="card-custom p-4 mb-4 border-2 border-primary bg-white shadow-sm">
+        <div class="d-flex align-items-center mb-3">
+            <div class="bg-primary text-white rounded-circle p-2 me-2">
+                <i class="bi bi-chat-heart-fill"></i>
+            </div>
+            <h5 class="fw-bold text-primary mb-0">Personalized Counselling Evaluation</h5>
+        </div>
+        <p class="text-dark lh-base p-3 bg-light rounded border mb-0" style="font-size: 0.95rem;">
+            {{ counselling.personalized_text }}
+        </p>
+    </div>
+
+    <!-- Prescribed Actionable Solutions -->
+    <div class="card-custom p-4 mb-4">
+        <h5 class="fw-bold text-dark border-bottom pb-2 mb-3">
+            <i class="bi bi-compass-fill text-primary me-2"></i> Prescribed Interventions & Action Plan
+        </h5>
+        <div class="row g-3 mb-4">
+            {% for rec in counselling.recommendations %}
+            <div class="col-md-6">
+                <div class="p-3 bg-light rounded-3 border h-100">
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="bi {{ rec.icon }} fs-4 text-primary me-2"></i>
+                        <h6 class="fw-bold text-dark mb-0">{{ rec.title }}</h6>
+                        <span class="badge bg-primary-subtle text-primary ms-auto small">{{ rec.badge }}</span>
+                    </div>
+                    <p class="text-muted small mb-0">{{ rec.details }}</p>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- Action Items Checklist -->
+        {% if counselling.action_items %}
+        <h6 class="fw-bold text-secondary mb-2">Student Action Items Checklist:</h6>
+        <div class="list-group list-group-flush small bg-light p-3 rounded border">
+            {% for act in counselling.action_items %}
+            <div class="list-group-item bg-transparent d-flex align-items-center">
+                <i class="bi bi-check2-square text-success fs-5 me-2"></i>
+                <span class="fw-semibold text-dark">{{ act }}</span>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+
+    <!-- Scholarship Directory (If applicable) -->
+    {% if counselling.scholarships %}
+    <div class="card-custom p-4 mb-4">
+        <h5 class="fw-bold text-dark border-bottom pb-2 mb-3">
+            <i class="bi bi-cash-stack text-success me-2"></i> Recommended Scholarship & Financial Aid Schemes
+        </h5>
+        <div class="row g-3">
+            {% for sch in counselling.scholarships %}
+            <div class="col-md-6">
+                <div class="p-3 bg-light rounded border h-100">
+                    <h6 class="fw-bold text-primary mb-1">{{ sch.name }}</h6>
+                    <small class="text-muted d-block mb-1"><strong>Eligibility:</strong> {{ sch.eligibility }}</small>
+                    <small class="text-success d-block mb-1"><strong>Grant:</strong> {{ sch.benefits }}</small>
+                    <small class="text-dark"><strong>Portal:</strong> <code>{{ sch.portal }}</code></small>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+
+    <!-- Career Pathways (If applicable) -->
+    {% if counselling.pathways %}
+    <div class="card-custom p-4 mb-4">
+        <h5 class="fw-bold text-dark border-bottom pb-2 mb-3">
+            <i class="bi bi-briefcase-fill text-primary me-2"></i> Postgraduate Career Trajectories
+        </h5>
+        <div class="row g-3">
+            {% for cp in counselling.pathways %}
+            <div class="col-md-6">
+                <div class="p-3 bg-light rounded border">
+                    <h6 class="fw-bold text-dark mb-1">{{ cp.title }} ({{ cp.duration }})</h6>
+                    <small class="text-muted d-block"><strong>Key Entrance Exams:</strong> {{ cp.entrance_exams }}</small>
+                    <small class="text-muted d-block"><strong>Top Industry Roles:</strong> {{ cp.top_roles | join(', ') }}</small>
+                    <small class="text-success fw-bold d-block mt-1">Average Starting CTC: {{ cp.avg_package }}</small>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+
+    {% else %}
+    <div class="card-custom p-5 text-center text-muted">
+        <i class="bi bi-person-x fs-1 d-block mb-2 text-secondary"></i>
+        <h5>No Student Profile Selected</h5>
+        <p class="small">Choose a student from the dropdown menu above to inspect their details and generate tailored counselling advice.</p>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

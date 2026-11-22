@@ -1,0 +1,275 @@
+{% extends "base.html" %}
+
+{% block title %}Non-Continuation Reason Analysis | EDUPREDICT AI{% endblock %}
+{% block page_title %}Non-Continuation Root Cause Analysis Dashboard{% endblock %}
+{% block page_icon %}<i class="bi bi-exclamation-diamond-fill text-danger"></i>{% endblock %}
+
+{% block content %}
+{% if is_empty %}
+<div class="app-card text-center py-5">
+    <div class="app-card-body">
+        <i class="bi bi-check-circle-fill text-success" style="font-size: 4rem;"></i>
+        <h3 class="mt-3">No Non-Continuing Student Records</h3>
+        <p class="text-muted">All students in the database are currently flagged as continuing or no data is recorded.</p>
+    </div>
+</div>
+{% else %}
+
+<!-- Overlap Explanation Notice Banner -->
+<div class="alert alert-warning border-warning d-flex align-items-center mb-4 shadow-sm" role="alert">
+    <i class="bi bi-info-circle-fill fs-3 me-3 text-warning"></i>
+    <div>
+        <strong class="d-block">Multi-Barrier Overlap Explanation:</strong>
+        {{ analysis.overlap_explanation }}
+    </div>
+</div>
+
+<!-- Reason Metric Cards Row -->
+<div class="row g-4 mb-4">
+    <div class="col-xl-3 col-md-6">
+        <div class="stat-card danger">
+            <div class="stat-label">Total Discontinued (N)</div>
+            <div class="stat-value">{{ "{:,}".format(analysis.total_non_continuing) }}</div>
+            <div class="stat-desc text-danger">
+                <i class="bi bi-person-x-fill"></i> Ground Truth Non-Continuing
+            </div>
+            <div class="stat-icon danger"><i class="bi bi-people"></i></div>
+        </div>
+    </div>
+    <div class="col-xl-3 col-md-6">
+        <div class="stat-card warning">
+            <div class="stat-label">Financial Difficulties</div>
+            <div class="stat-value">{{ "{:,}".format(analysis.financial.count) }}</div>
+            <div class="stat-desc text-dark">
+                <i class="bi bi-percent"></i> <strong>{{ analysis.financial.pct }}%</strong> of Discontinuing
+            </div>
+            <div class="stat-icon warning"><i class="bi bi-currency-rupee"></i></div>
+        </div>
+    </div>
+    <div class="col-xl-3 col-md-6">
+        <div class="stat-card purple">
+            <div class="stat-label">Low Motivation & Engagement</div>
+            <div class="stat-value">{{ "{:,}".format(analysis.motivation.count) }}</div>
+            <div class="stat-desc text-purple">
+                <i class="bi bi-percent"></i> <strong>{{ analysis.motivation.pct }}%</strong> of Discontinuing
+            </div>
+            <div class="stat-icon purple"><i class="bi bi-lightning-charge"></i></div>
+        </div>
+    </div>
+    <div class="col-xl-3 col-md-6">
+        <div class="stat-card navy">
+            <div class="stat-label">Career / Job Urgency</div>
+            <div class="stat-value">{{ "{:,}".format(analysis.employment.count) }}</div>
+            <div class="stat-desc text-primary">
+                <i class="bi bi-percent"></i> <strong>{{ analysis.employment.pct }}%</strong> of Discontinuing
+            </div>
+            <div class="stat-icon navy"><i class="bi bi-briefcase"></i></div>
+        </div>
+    </div>
+</div>
+
+<!-- Highlight Most Prevalent Barrier -->
+{% if analysis.most_common_reason %}
+<div class="app-card mb-4 border-danger">
+    <div class="app-card-body p-3">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <div>
+                <span class="badge bg-danger text-uppercase px-3 py-1 me-2">Primary Barrier Identified</span>
+                <span class="h5 fw-bold mb-0 text-dark">{{ analysis.most_common_reason.name }}</span>
+                <span class="text-muted small ms-2">
+                    affects <strong>{{ analysis.most_common_reason.count }}</strong> students (<strong>{{ analysis.most_common_reason.pct }}%</strong>).
+                </span>
+            </div>
+            <a href="{{ url_for('prediction_counselling') }}" class="btn btn-outline-danger btn-sm">
+                <i class="bi bi-heart-pulse me-1"></i> Prescribe Recommended Counselling
+            </a>
+        </div>
+    </div>
+</div>
+{% endif %}
+
+<!-- Row 1: Reason-wise Pie Chart & Reason-wise Bar Chart -->
+<div class="row g-4 mb-4">
+    <!-- 1. Reason-wise Pie Chart -->
+    <div class="col-lg-5">
+        <div class="app-card h-100 mb-0">
+            <div class="app-card-header">
+                <h3 class="app-card-title">
+                    <i class="bi bi-pie-chart-fill text-danger"></i> 1. Discontinuation Reasons (Proportions)
+                </h3>
+            </div>
+            <div class="app-card-body d-flex flex-column align-items-center justify-content-center">
+                <div style="position: relative; width: 100%; max-width: 320px; height: 280px;">
+                    <canvas id="chartReasonPie"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Reason-wise Bar Chart -->
+    <div class="col-lg-7">
+        <div class="app-card h-100 mb-0">
+            <div class="app-card-header">
+                <h3 class="app-card-title">
+                    <i class="bi bi-bar-chart-fill text-primary"></i> 2. Affected Student Count by Reason
+                </h3>
+            </div>
+            <div class="app-card-body">
+                <div style="position: relative; width: 100%; height: 280px;">
+                    <canvas id="chartReasonBar"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Row 2: Percentage Comparison Chart & Counselling Recommendation Distribution Chart -->
+<div class="row g-4 mb-4">
+    <!-- 3. Percentage Comparison Chart -->
+    <div class="col-lg-6">
+        <div class="app-card h-100 mb-0">
+            <div class="app-card-header">
+                <h3 class="app-card-title">
+                    <i class="bi bi-percent text-purple"></i> 3. Reason Percentage Comparison (% Overlap)
+                </h3>
+            </div>
+            <div class="app-card-body">
+                <div style="position: relative; width: 100%; height: 290px;">
+                    <canvas id="chartReasonPct"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Counselling Recommendation Distribution Chart -->
+    <div class="col-lg-6">
+        <div class="app-card h-100 mb-0">
+            <div class="app-card-header">
+                <h3 class="app-card-title">
+                    <i class="bi bi-heart-pulse text-success"></i> 5. Recommended Counselling Distribution
+                </h3>
+            </div>
+            <div class="app-card-body">
+                <div style="position: relative; width: 100%; height: 290px;">
+                    <canvas id="chartCounselDist"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Row 3: 4. Attribute-wise Analysis Table -->
+<div class="app-card">
+    <div class="app-card-header">
+        <h3 class="app-card-title">
+            <i class="bi bi-table text-primary"></i> 4. Department-wise Non-Continuation Concentration
+        </h3>
+    </div>
+    <div class="app-card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover mb-0">
+                <thead>
+                    <tr>
+                        <th>Department</th>
+                        <th class="text-center">Non-Continuing Students</th>
+                        <th class="text-center">% of Total Discontinued Population</th>
+                        <th class="text-center">Risk Intensity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for d in analysis.department_breakdown %}
+                    <tr>
+                        <td><strong>{{ d.Department }}</strong></td>
+                        <td class="text-center fw-bold text-danger">{{ d.count }}</td>
+                        <td class="text-center">
+                            <div class="d-flex align-items-center justify-content-center gap-2">
+                                <div class="progress flex-grow-1" style="height: 6px; max-width: 100px;">
+                                    <div class="progress-bar bg-danger" role="progressbar" style="width: {{ d.pct_of_non_cont }}%"></div>
+                                </div>
+                                <span class="small fw-bold">{{ d.pct_of_non_cont }}%</span>
+                            </div>
+                        </td>
+                        <td class="text-center">
+                            {% if d.pct_of_non_cont >= 15.0 %}
+                            <span class="badge bg-danger">Critical Focus</span>
+                            {% elif d.pct_of_non_cont >= 10.0 %}
+                            <span class="badge bg-warning text-dark">Moderate</span>
+                            {% else %}
+                            <span class="badge bg-secondary">Low</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    fetch('/api/chart-data/reason-analysis')
+        .then(res => res.json())
+        .then(payload => {
+            // 1. Reason Pie Chart
+            if (payload.pie_chart) {
+                new Chart(document.getElementById('chartReasonPie'), {
+                    type: 'doughnut',
+                    data: payload.pie_chart,
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { position: 'bottom' } }
+                    }
+                });
+            }
+
+            // 2. Reason Bar Chart
+            if (payload.bar_chart) {
+                new Chart(document.getElementById('chartReasonBar'), {
+                    type: 'bar',
+                    data: payload.bar_chart,
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: { y: { beginAtZero: true } },
+                        plugins: { legend: { display: false } }
+                    }
+                });
+            }
+
+            // 3. Reason Percentage Chart
+            if (payload.pct_chart) {
+                new Chart(document.getElementById('chartReasonPct'), {
+                    type: 'bar',
+                    data: payload.pct_chart,
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: { y: { beginAtZero: true, max: 100, title: { display: true, text: '% Affected' } } },
+                        plugins: { legend: { display: false } }
+                    }
+                });
+            }
+
+            // 5. Counselling Distribution Chart
+            if (payload.counsel_chart) {
+                new Chart(document.getElementById('chartCounselDist'), {
+                    type: 'bar',
+                    data: payload.counsel_chart,
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: { y: { beginAtZero: true } },
+                        plugins: { legend: { display: false } }
+                    }
+                });
+            }
+        })
+        .catch(err => console.error('Error fetching reason charts:', err));
+});
+</script>
+{% endblock %}

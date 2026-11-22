@@ -1,0 +1,280 @@
+{% extends "base.html" %}
+
+{% block title %}Edit Student {{ student.Student_ID }} | EDUPREDICT AI{% endblock %}
+{% block page_title %}Edit Student Record: {{ student.Student_ID }}{% endblock %}
+{% block page_icon %}<i class="bi bi-pencil-square text-primary"></i>{% endblock %}
+
+{% block content %}
+<div class="app-card mb-4">
+    <div class="app-card-header">
+        <h3 class="app-card-title">
+            <i class="bi bi-person-gear text-purple"></i> Modify Student Information
+        </h3>
+        <a href="{{ url_for('data_collection') }}" class="btn btn-outline-secondary btn-sm">
+            <i class="bi bi-arrow-left me-1"></i> Back to Student List
+        </a>
+    </div>
+    <div class="app-card-body">
+        <form method="POST" action="{{ url_for('edit_student', student_id=student.Student_ID) }}">
+            <!-- SECTION 1: IDENTITY & ACADEMIC -->
+            <div class="form-section-title">
+                <i class="bi bi-mortarboard text-purple"></i> 1. Demographic & Core Academic Profile
+            </div>
+            <div class="row g-3 mb-4">
+                <div class="col-md-3">
+                    <label class="form-label" for="Student_ID">Student ID</label>
+                    <input type="text" class="form-control bg-light" id="Student_ID" name="Student_ID" value="{{ student.Student_ID }}" readonly>
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label" for="Age">Age <span class="text-danger">*</span></label>
+                    <input type="number" class="form-control" id="Age" name="Age" min="15" max="70" required value="{{ student.Age }}">
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Gender">Gender <span class="text-danger">*</span></label>
+                    <select class="form-select" id="Gender" name="Gender" required>
+                        <option value="Male" {{ 'selected' if student.Gender == 'Male' else '' }}>Male</option>
+                        <option value="Female" {{ 'selected' if student.Gender == 'Female' else '' }}>Female</option>
+                    </select>
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label" for="Department">Department <span class="text-danger">*</span></label>
+                    <select class="form-select" id="Department" name="Department" required>
+                        {% for d in ['Computer Science', 'Information Science', 'Management', 'Commerce', 'Science', 'Mechanical', 'Electronics', 'Civil'] %}
+                        <option value="{{ d }}" {{ 'selected' if student.Department == d else '' }}>{{ d }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Previous_Qualification">Previous Qualification <span class="text-danger">*</span></label>
+                    <select class="form-select" id="Previous_Qualification" name="Previous_Qualification" required>
+                        {% for q in ['PUC/12th', 'Diploma', 'Other'] %}
+                        <option value="{{ q }}" {{ 'selected' if student.Previous_Qualification == q else '' }}>{{ q }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="High_School_Type">High School Type <span class="text-danger">*</span></label>
+                    <select class="form-select" id="High_School_Type" name="High_School_Type" required>
+                        {% for h in ['Government', 'Private', 'Aided'] %}
+                        <option value="{{ h }}" {{ 'selected' if student.High_School_Type == h else '' }}>{{ h }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="High_School_Grade">High School Grade (%) <span class="text-danger">*</span></label>
+                    <input type="number" step="0.1" class="form-control" id="High_School_Grade" name="High_School_Grade" min="0" max="100" required value="{{ student.High_School_Grade }}">
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Entrance_Exam_Score">Entrance Exam Score <span class="text-danger">*</span></label>
+                    <input type="number" step="0.1" class="form-control" id="Entrance_Exam_Score" name="Entrance_Exam_Score" min="0" max="100" required value="{{ student.Entrance_Exam_Score }}">
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label" for="Semester">Semester <span class="text-danger">*</span></label>
+                    <input type="number" class="form-control" id="Semester" name="Semester" min="1" max="10" required value="{{ student.Semester }}">
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label" for="Semesters_Completed">Semesters Completed <span class="text-danger">*</span></label>
+                    <input type="number" class="form-control" id="Semesters_Completed" name="Semesters_Completed" min="0" max="10" required value="{{ student.Semesters_Completed }}">
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label" for="Cumulative_GPA">Cumulative GPA <span class="text-danger">*</span></label>
+                    <input type="number" step="0.01" class="form-control" id="Cumulative_GPA" name="Cumulative_GPA" min="0" max="10" required value="{{ student.Cumulative_GPA }}">
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label" for="Number_of_Failed_Courses">Failed Courses <span class="text-danger">*</span></label>
+                    <input type="number" class="form-control" id="Number_of_Failed_Courses" name="Number_of_Failed_Courses" min="0" max="20" required value="{{ student.Number_of_Failed_Courses }}">
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label" for="Attendance_Percentage">Attendance (%) <span class="text-danger">*</span></label>
+                    <input type="number" step="0.1" class="form-control" id="Attendance_Percentage" name="Attendance_Percentage" min="0" max="100" required value="{{ student.Attendance_Percentage }}">
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label" for="Academic_Performance">Academic Perf. <span class="text-danger">*</span></label>
+                    <select class="form-select" id="Academic_Performance" name="Academic_Performance" required>
+                        {% for p in ['Good', 'Average', 'Low', 'Very Low'] %}
+                        <option value="{{ p }}" {{ 'selected' if student.Academic_Performance == p else '' }}>{{ p }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <!-- SECTION 2: SOCIO-ECONOMIC -->
+            <div class="form-section-title">
+                <i class="bi bi-cash-coin text-purple"></i> 2. Socio-Economic & Family Background
+            </div>
+            <div class="row g-3 mb-4">
+                <div class="col-md-3">
+                    <label class="form-label" for="Family_Income_INR">Family Income (INR) <span class="text-danger">*</span></label>
+                    <input type="number" class="form-control" id="Family_Income_INR" name="Family_Income_INR" min="0" required value="{{ student.Family_Income_INR }}">
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label" for="Scholarship_Holder">Scholarship Holder <span class="text-danger">*</span></label>
+                    <select class="form-select" id="Scholarship_Holder" name="Scholarship_Holder" required>
+                        <option value="No" {{ 'selected' if student.Scholarship_Holder == 'No' else '' }}>No</option>
+                        <option value="Yes" {{ 'selected' if student.Scholarship_Holder == 'Yes' else '' }}>Yes</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label" for="Financial_Assistance">Financial Aid <span class="text-danger">*</span></label>
+                    <select class="form-select" id="Financial_Assistance" name="Financial_Assistance" required>
+                        <option value="No" {{ 'selected' if student.Financial_Assistance == 'No' else '' }}>No</option>
+                        <option value="Yes" {{ 'selected' if student.Financial_Assistance == 'Yes' else '' }}>Yes</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Tuition_Fee_Status">Tuition Fee Status <span class="text-danger">*</span></label>
+                    <select class="form-select" id="Tuition_Fee_Status" name="Tuition_Fee_Status" required>
+                        <option value="Up to Date" {{ 'selected' if student.Tuition_Fee_Status == 'Up to Date' else '' }}>Up to Date</option>
+                        <option value="Delayed" {{ 'selected' if student.Tuition_Fee_Status == 'Delayed' else '' }}>Delayed</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label" for="Debtor_Status">Debtor Status <span class="text-danger">*</span></label>
+                    <select class="form-select" id="Debtor_Status" name="Debtor_Status" required>
+                        <option value="No" {{ 'selected' if student.Debtor_Status == 'No' else '' }}>No</option>
+                        <option value="Yes" {{ 'selected' if student.Debtor_Status == 'Yes' else '' }}>Yes</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Father_Occupation">Father Occupation <span class="text-danger">*</span></label>
+                    <select class="form-select" id="Father_Occupation" name="Father_Occupation" required>
+                        {% for o in ['Salaried', 'Business', 'Professional', 'Farmer', 'Daily Wage', 'Unemployed'] %}
+                        <option value="{{ o }}" {{ 'selected' if student.Father_Occupation == o else '' }}>{{ o }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Father_Qualification">Father Qualification <span class="text-danger">*</span></label>
+                    <select class="form-select" id="Father_Qualification" name="Father_Qualification" required>
+                        {% for q in ['Graduate', 'Postgraduate', '12th', 'Diploma', '10th', 'Below 10th'] %}
+                        <option value="{{ q }}" {{ 'selected' if student.Father_Qualification == q else '' }}>{{ q }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Mother_Occupation">Mother Occupation <span class="text-danger">*</span></label>
+                    <select class="form-select" id="Mother_Occupation" name="Mother_Occupation" required>
+                        {% for o in ['Homemaker', 'Salaried', 'Business', 'Professional', 'Farmer', 'Daily Wage'] %}
+                        <option value="{{ o }}" {{ 'selected' if student.Mother_Occupation == o else '' }}>{{ o }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Mother_Qualification">Mother Qualification <span class="text-danger">*</span></label>
+                    <select class="form-select" id="Mother_Qualification" name="Mother_Qualification" required>
+                        {% for q in ['12th', 'Graduate', '10th', 'Diploma', 'Postgraduate', 'Below 10th'] %}
+                        <option value="{{ q }}" {{ 'selected' if student.Mother_Qualification == q else '' }}>{{ q }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Family_Support">Family Support <span class="text-danger">*</span></label>
+                    <select class="form-select" id="Family_Support" name="Family_Support" required>
+                        {% for s in ['High', 'Medium', 'Low'] %}
+                        <option value="{{ s }}" {{ 'selected' if student.Family_Support == s else '' }}>{{ s }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <!-- SECTION 3: BEHAVIORAL & TARGET -->
+            <div class="form-section-title">
+                <i class="bi bi-lightbulb text-purple"></i> 3. Behavioral, Career & Continuation Status
+            </div>
+            <div class="row g-3 mb-4">
+                <div class="col-md-3">
+                    <label class="form-label" for="Student_Support_Program">Support Program</label>
+                    <select class="form-select" id="Student_Support_Program" name="Student_Support_Program" required>
+                        <option value="No" {{ 'selected' if student.Student_Support_Program == 'No' else '' }}>No</option>
+                        <option value="Yes" {{ 'selected' if student.Student_Support_Program == 'Yes' else '' }}>Yes</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Educational_Special_Needs">Special Needs</label>
+                    <select class="form-select" id="Educational_Special_Needs" name="Educational_Special_Needs" required>
+                        <option value="No" {{ 'selected' if student.Educational_Special_Needs == 'No' else '' }}>No</option>
+                        <option value="Yes" {{ 'selected' if student.Educational_Special_Needs == 'Yes' else '' }}>Yes</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Disability">Disability</label>
+                    <select class="form-select" id="Disability" name="Disability" required>
+                        <option value="No" {{ 'selected' if student.Disability == 'No' else '' }}>No</option>
+                        <option value="Yes" {{ 'selected' if student.Disability == 'Yes' else '' }}>Yes</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Career_Change">Career Change Intent</label>
+                    <select class="form-select" id="Career_Change" name="Career_Change" required>
+                        <option value="No" {{ 'selected' if student.Career_Change == 'No' else '' }}>No</option>
+                        <option value="Yes" {{ 'selected' if student.Career_Change == 'Yes' else '' }}>Yes</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Second_Career">Second Career</label>
+                    <select class="form-select" id="Second_Career" name="Second_Career" required>
+                        <option value="No" {{ 'selected' if student.Second_Career == 'No' else '' }}>No</option>
+                        <option value="Yes" {{ 'selected' if student.Second_Career == 'Yes' else '' }}>Yes</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Motivation">Motivation Level</label>
+                    <select class="form-select" id="Motivation" name="Motivation" required>
+                        {% for m in ['High', 'Medium', 'Low'] %}
+                        <option value="{{ m }}" {{ 'selected' if student.Motivation == m else '' }}>{{ m }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Student_Engagement">Student Engagement</label>
+                    <select class="form-select" id="Student_Engagement" name="Student_Engagement" required>
+                        {% for e in ['High', 'Medium', 'Low'] %}
+                        <option value="{{ e }}" {{ 'selected' if student.Student_Engagement == e else '' }}>{{ e }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Time_Management">Time Management</label>
+                    <select class="form-select" id="Time_Management" name="Time_Management" required>
+                        {% for t in ['Good', 'Average', 'Poor'] %}
+                        <option value="{{ t }}" {{ 'selected' if student.Time_Management == t else '' }}>{{ t }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Learning_Method">Learning Method</label>
+                    <select class="form-select" id="Learning_Method" name="Learning_Method" required>
+                        {% for l in ['Self Study', 'Group Study', 'Online Learning', 'Mixed'] %}
+                        <option value="{{ l }}" {{ 'selected' if student.Learning_Method == l else '' }}>{{ l }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label" for="Mentoring_Support">Mentoring Support</label>
+                    <select class="form-select" id="Mentoring_Support" name="Mentoring_Support" required>
+                        <option value="Yes" {{ 'selected' if student.Mentoring_Support == 'Yes' else '' }}>Yes</option>
+                        <option value="No" {{ 'selected' if student.Mentoring_Support == 'No' else '' }}>No</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label fw-bold text-primary" for="Higher_Education_Continuation">
+                        Higher Education Continuation
+                    </label>
+                    <select class="form-select border-primary" id="Higher_Education_Continuation" name="Higher_Education_Continuation" required>
+                        <option value="Yes" {{ 'selected' if student.Higher_Education_Continuation == 'Yes' else '' }}>Yes - Continue Master's Degree</option>
+                        <option value="No" {{ 'selected' if student.Higher_Education_Continuation == 'No' else '' }}>No - Not Continue Master's Degree</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Submit and Cancel Buttons -->
+            <div class="d-flex gap-3 justify-content-end pt-3 border-top">
+                <a href="{{ url_for('data_collection') }}" class="btn btn-secondary px-4">Cancel</a>
+                <button type="submit" class="btn btn-primary px-4">
+                    <i class="bi bi-save me-1"></i> Update Record in MySQL
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

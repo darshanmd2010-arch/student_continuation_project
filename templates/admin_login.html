@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Administrator Authentication{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center align-items-center" style="min-height: 65vh;">
+        <div class="col-md-5 col-lg-4">
+            <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+                <div class="card-header bg-primary text-white text-center py-4">
+                    <div class="fs-1 mb-2"><i class="bi bi-shield-lock-fill text-warning"></i></div>
+                    <h4 class="fw-bold mb-0">Administrator Login</h4>
+                    <small class="text-white-50">Authorized Faculty & Admin Access Only</small>
+                </div>
+                <div class="card-body p-4">
+                    <form method="POST" action="{{ url_for('admin.login', next=request.args.get('next')) }}">
+                        <div class="mb-3">
+                            <label class="form-label fw-bold small text-muted">Admin Username</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light"><i class="bi bi-person"></i></span>
+                                <input type="text" class="form-control" name="username" placeholder="Username" value="admin" required autofocus>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label fw-bold small text-muted">Admin Password</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light"><i class="bi bi-key"></i></span>
+                                <input type="password" class="form-control" name="password" placeholder="Password" value="admin123" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 fw-bold py-2 shadow-sm">
+                            <i class="bi bi-box-arrow-in-right me-1"></i> Sign In to Dashboard
+                        </button>
+                    </form>
+
+                    <div class="alert alert-light border small text-muted text-center mt-4 mb-0">
+                        <i class="bi bi-info-circle me-1"></i> Default Demo Credentials:<br/>
+                        <strong>Username:</strong> <code>admin</code> &bull; <strong>Password:</strong> <code>admin123</code>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

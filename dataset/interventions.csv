@@ -1,0 +1,2191 @@
+Student_ID,Chance_of_continuing_pct,Risk,Barrier,Recommendation,Status
+STU00001,48.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00001,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00001,48.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00001,48.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00014,48.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00014,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00019,49.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00019,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00019,49.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00021,44.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00021,44.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00021,44.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00021,44.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00037,47.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00037,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00037,47.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00048,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00048,49.2,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00048,49.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00048,49.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00050,48.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00050,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00050,48.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00050,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00061,46.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00061,46.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00061,46.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00061,46.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00064,44.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00064,44.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00064,44.1,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00064,44.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00074,45.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00074,45.1,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00081,48.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00081,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00081,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00124,46.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00124,46.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00124,46.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00127,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00127,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00141,44.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00141,44.3,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00141,44.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00141,44.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00150,44.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00150,44.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00150,44.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00150,44.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00150,44.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00151,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00151,49.8,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00151,49.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00152,47.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00152,47.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00152,47.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00156,39.8,High,Academic,Academic mentoring and remedial classes,Pending
+STU00156,39.8,High,Family,Family counselling session on the value of higher education,Pending
+STU00156,39.8,High,Support,Enrol in a student support and mentoring programme,Pending
+STU00174,49.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00174,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00174,49.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00197,49.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00197,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00197,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00203,44.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00203,44.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00203,44.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00245,45.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00245,45.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00245,45.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00245,45.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00250,47.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00250,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00250,47.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00250,47.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00250,47.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00275,49.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00275,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00275,49.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00276,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00276,48.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00276,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00316,45.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00316,45.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00316,45.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00323,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00337,45.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00337,45.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00350,46.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00350,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00350,46.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00350,46.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00376,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00376,48.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00377,48.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00377,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00377,48.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00377,48.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00377,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00396,44.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00396,44.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00396,44.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00411,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00411,49.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00415,40.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00415,40.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00439,47.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00439,47.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00452,48.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00452,48.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00468,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00468,49.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00470,44.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00470,44.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00471,48.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00471,48.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00471,48.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00478,49.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00478,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00478,49.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00480,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00480,49.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00480,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00484,42.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00484,42.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00484,42.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00484,42.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00526,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00548,39.6,High,Academic,Academic mentoring and remedial classes,Pending
+STU00548,39.6,High,Motivation,Career counselling and motivation workshops,Pending
+STU00548,39.6,High,Support,Enrol in a student support and mentoring programme,Pending
+STU00558,47.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00558,47.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00558,47.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00558,47.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00558,47.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00569,44.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00569,44.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00571,44.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00571,44.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00582,44.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00582,44.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00582,44.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00592,46.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00616,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00616,46.8,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00616,46.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00618,48.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00618,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00618,48.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00618,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00635,48.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00635,48.2,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00635,48.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00640,49.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00640,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00640,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00646,46.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00646,46.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00646,46.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00657,44.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00657,44.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00692,46.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00692,46.3,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00692,46.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00692,46.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00703,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00703,49.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00703,49.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00720,42.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00720,42.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00720,42.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00725,46.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00725,46.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00725,46.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00725,46.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00729,48.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00729,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00729,48.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00729,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00738,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00738,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00769,46.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00769,46.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00778,48.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00778,48.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00780,44.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00780,44.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00780,44.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00780,44.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00802,48.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00802,48.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00802,48.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00828,39.0,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00828,39.0,High,Academic,Academic mentoring and remedial classes,Pending
+STU00828,39.0,High,Family,Family counselling session on the value of higher education,Pending
+STU00828,39.0,High,Motivation,Career counselling and motivation workshops,Pending
+STU00828,39.0,High,Support,Enrol in a student support and mentoring programme,Pending
+STU00833,44.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00833,44.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00833,44.2,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00833,44.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00845,42.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00845,42.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00845,42.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00894,45.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00894,45.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00907,42.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00907,42.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00959,46.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00959,46.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU00959,46.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU00964,42.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU00964,42.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU00964,42.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU00964,42.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01000,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01000,48.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01000,48.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01022,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01022,49.5,Medium,Family,Family counselling session on the value of higher education,Pending
+STU01022,49.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01022,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01023,49.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01023,49.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01023,49.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01026,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01026,49.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01026,49.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01041,41.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01041,41.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01042,50.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01073,45.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01073,45.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01073,45.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01082,47.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01082,47.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01082,47.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01152,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01152,49.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU01152,49.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01152,49.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01163,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01163,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01174,47.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01174,47.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01178,49.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01178,49.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01189,37.5,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01189,37.5,High,Academic,Academic mentoring and remedial classes,Pending
+STU01189,37.5,High,Support,Enrol in a student support and mentoring programme,Pending
+STU01191,44.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01191,44.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01191,44.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01193,25.7,High,Academic,Academic mentoring and remedial classes,Pending
+STU01193,25.7,High,Motivation,Career counselling and motivation workshops,Pending
+STU01197,46.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01199,50.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01199,50.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01216,45.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01228,49.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01228,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01228,49.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01240,46.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01240,46.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01240,46.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01248,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01248,49.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01261,49.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01261,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01261,49.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01263,49.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01263,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01263,49.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01271,39.8,High,Academic,Academic mentoring and remedial classes,Pending
+STU01271,39.8,High,Motivation,Career counselling and motivation workshops,Pending
+STU01271,39.8,High,Support,Enrol in a student support and mentoring programme,Pending
+STU01301,44.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01301,44.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01306,48.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01306,48.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01328,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01328,48.5,Medium,Family,Family counselling session on the value of higher education,Pending
+STU01328,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01338,47.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01338,47.2,Medium,Family,Family counselling session on the value of higher education,Pending
+STU01338,47.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01341,45.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01341,45.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01355,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01355,49.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01394,46.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01394,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01394,46.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01394,46.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01408,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01424,45.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01424,45.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01424,45.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01425,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01425,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01434,50.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01434,50.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01442,47.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01484,39.8,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01484,39.8,High,Academic,Academic mentoring and remedial classes,Pending
+STU01484,39.8,High,Motivation,Career counselling and motivation workshops,Pending
+STU01503,46.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01503,46.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU01503,46.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01503,46.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01505,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01505,48.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01512,38.0,High,Academic,Academic mentoring and remedial classes,Pending
+STU01518,45.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01518,45.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01518,45.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01523,44.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01523,44.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01536,45.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01536,45.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01541,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01548,48.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01548,48.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01548,48.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01559,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01559,49.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01559,49.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01563,34.4,High,Academic,Academic mentoring and remedial classes,Pending
+STU01563,34.4,High,Motivation,Career counselling and motivation workshops,Pending
+STU01563,34.4,High,Support,Enrol in a student support and mentoring programme,Pending
+STU01574,47.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01574,47.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01578,41.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01578,41.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01578,41.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01587,45.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01587,45.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01604,42.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01604,42.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01618,50.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01618,50.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01618,50.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01619,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01619,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01625,46.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01625,46.3,Medium,Family,Family counselling session on the value of higher education,Pending
+STU01631,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01671,41.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01671,41.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01671,41.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01672,49.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01672,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01691,49.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01691,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01691,49.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01701,44.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01701,44.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01701,44.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU01701,44.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01701,44.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01706,45.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01720,47.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01743,47.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01743,47.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01743,47.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01750,46.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01750,46.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01750,46.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01767,43.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01767,43.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01790,46.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01790,46.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01790,46.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01818,44.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01818,44.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01818,44.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01843,46.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01843,46.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01843,46.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU01843,46.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01850,47.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01850,47.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01852,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01853,43.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01853,43.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU01853,43.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01853,43.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01879,44.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01879,44.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU01879,44.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01883,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01883,49.2,Medium,Family,Family counselling session on the value of higher education,Pending
+STU01883,49.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01896,48.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01896,48.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01898,48.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01898,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01898,48.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01926,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01926,48.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01926,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01943,48.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01943,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01943,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01965,48.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01965,48.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01967,37.4,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU01967,37.4,High,Academic,Academic mentoring and remedial classes,Pending
+STU01967,37.4,High,Motivation,Career counselling and motivation workshops,Pending
+STU01967,37.4,High,Support,Enrol in a student support and mentoring programme,Pending
+STU01970,46.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01970,46.3,Medium,Family,Family counselling session on the value of higher education,Pending
+STU01970,46.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01970,46.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01984,42.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01984,42.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU01990,49.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU01990,49.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU01990,49.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02002,43.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02002,43.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02003,44.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02003,44.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02003,44.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02013,38.5,High,Academic,Academic mentoring and remedial classes,Pending
+STU02031,35.1,High,Academic,Academic mentoring and remedial classes,Pending
+STU02031,35.1,High,Motivation,Career counselling and motivation workshops,Pending
+STU02031,35.1,High,Support,Enrol in a student support and mentoring programme,Pending
+STU02037,49.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02037,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02037,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02039,45.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02039,45.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02039,45.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02039,45.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02054,47.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02054,47.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02054,47.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02054,47.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02088,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02088,49.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02096,47.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02096,47.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02096,47.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU02096,47.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02101,41.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02101,41.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02101,41.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02104,45.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02104,45.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02104,45.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02121,44.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02121,44.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02126,45.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02126,45.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02126,45.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02132,49.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02132,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02132,49.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02140,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02140,46.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02140,46.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02151,42.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02151,42.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02151,42.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02151,42.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02163,42.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02163,42.5,Medium,Family,Family counselling session on the value of higher education,Pending
+STU02163,42.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02170,46.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02170,46.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02170,46.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02174,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02174,49.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02188,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02188,46.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02207,48.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02207,48.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02207,48.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02223,47.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02223,47.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02232,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02232,48.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02232,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02238,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02267,44.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02267,44.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02272,46.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02272,46.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02272,46.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02282,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02282,49.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02302,49.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02302,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02302,49.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02315,36.1,High,Academic,Academic mentoring and remedial classes,Pending
+STU02315,36.1,High,Motivation,Career counselling and motivation workshops,Pending
+STU02315,36.1,High,Support,Enrol in a student support and mentoring programme,Pending
+STU02323,45.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02323,45.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02327,48.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02327,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02327,48.8,Medium,Family,Family counselling session on the value of higher education,Pending
+STU02327,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02342,37.4,High,Academic,Academic mentoring and remedial classes,Pending
+STU02342,37.4,High,Motivation,Career counselling and motivation workshops,Pending
+STU02342,37.4,High,Support,Enrol in a student support and mentoring programme,Pending
+STU02344,49.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02344,49.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02352,47.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02352,47.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02403,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02403,49.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02416,48.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02416,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02418,48.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02418,48.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02418,48.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02425,42.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02425,42.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02425,42.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02425,42.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02444,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02444,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02473,48.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02473,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02473,48.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02485,43.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02485,43.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02485,43.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02488,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02488,47.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU02488,47.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02489,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02489,49.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02509,49.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02509,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02509,49.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02516,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02516,48.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02537,48.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02537,48.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02538,49.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02564,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02564,49.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU02564,49.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02564,49.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02566,47.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02566,47.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02566,47.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02600,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02600,49.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02606,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02606,49.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU02608,45.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02608,45.8,Medium,Family,Family counselling session on the value of higher education,Pending
+STU02608,45.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02646,36.3,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02646,36.3,High,Academic,Academic mentoring and remedial classes,Pending
+STU02646,36.3,High,Motivation,Career counselling and motivation workshops,Pending
+STU02649,37.9,High,Academic,Academic mentoring and remedial classes,Pending
+STU02652,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02652,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02659,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02659,48.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02659,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02661,49.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02661,49.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02671,42.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02692,35.9,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02692,35.9,High,Academic,Academic mentoring and remedial classes,Pending
+STU02692,35.9,High,Motivation,Career counselling and motivation workshops,Pending
+STU02692,35.9,High,Support,Enrol in a student support and mentoring programme,Pending
+STU02744,45.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02744,45.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02751,43.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02751,43.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02770,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02770,48.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02771,47.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02771,47.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU02771,47.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02801,45.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02801,45.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02801,45.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02829,50.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02829,50.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02829,50.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02831,49.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02831,49.3,Medium,Family,Family counselling session on the value of higher education,Pending
+STU02833,49.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02833,49.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02834,47.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02834,47.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU02834,47.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU02847,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02847,49.1,Medium,Family,Family counselling session on the value of higher education,Pending
+STU02882,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02882,49.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02906,49.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02906,49.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02906,49.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02944,45.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02957,45.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU02957,45.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU02957,45.3,Medium,Family,Family counselling session on the value of higher education,Pending
+STU02957,45.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02964,41.7,Medium,General,General career counselling,Pending
+STU02965,36.5,High,Academic,Academic mentoring and remedial classes,Pending
+STU02965,36.5,High,Support,Enrol in a student support and mentoring programme,Pending
+STU02978,45.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU02983,45.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03005,47.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03005,47.5,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03007,44.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03009,44.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03009,44.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03009,44.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03009,44.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03016,45.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03016,45.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03037,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03053,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03054,44.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03054,44.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03057,47.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03057,47.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03057,47.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03065,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03073,47.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03073,47.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03073,47.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03080,50.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03080,50.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03080,50.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03080,50.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03080,50.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03085,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03085,47.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03085,47.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03086,47.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03086,47.1,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03086,47.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03086,47.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03099,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03099,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03108,46.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03108,46.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03108,46.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03108,46.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03112,43.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03112,43.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03112,43.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03113,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03113,49.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03183,45.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03183,45.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03183,45.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03190,46.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03190,46.5,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03190,46.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03190,46.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03197,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03197,49.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03197,49.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03200,41.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03200,41.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03200,41.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03208,46.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03208,46.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03216,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03216,49.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03216,49.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03223,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03223,46.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03224,46.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03224,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03224,46.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03224,46.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03226,46.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03227,43.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03227,43.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03227,43.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03227,43.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03240,32.9,High,Academic,Academic mentoring and remedial classes,Pending
+STU03240,32.9,High,Family,Family counselling session on the value of higher education,Pending
+STU03240,32.9,High,Motivation,Career counselling and motivation workshops,Pending
+STU03240,32.9,High,Support,Enrol in a student support and mentoring programme,Pending
+STU03241,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03241,48.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03261,49.1,Medium,General,General career counselling,Pending
+STU03283,48.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03283,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03283,48.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03311,46.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03311,46.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03312,47.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03312,47.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03312,47.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03312,47.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03331,41.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03331,41.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03334,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03334,48.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03353,49.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03353,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03353,49.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03353,49.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03353,49.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03384,41.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03384,41.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03384,41.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03384,41.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03399,32.8,High,Academic,Academic mentoring and remedial classes,Pending
+STU03399,32.8,High,Motivation,Career counselling and motivation workshops,Pending
+STU03420,48.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03420,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03420,48.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03421,46.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03421,46.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03431,48.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03433,45.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03433,45.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03439,47.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03439,47.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03439,47.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03443,42.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03443,42.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03443,42.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03450,47.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03450,47.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03457,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03457,48.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03457,48.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03460,48.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03460,48.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03460,48.2,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03460,48.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03474,48.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03501,48.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03501,48.2,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03501,48.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03505,40.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03505,40.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03505,40.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03505,40.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03509,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03509,49.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03509,49.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03532,49.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03532,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03536,49.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03536,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03536,49.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03562,48.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03562,48.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03562,48.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03569,46.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03569,46.1,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03569,46.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03573,47.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03573,47.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03573,47.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03575,48.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03594,46.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03594,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03594,46.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03599,44.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03599,44.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03599,44.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03599,44.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03618,44.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03619,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03619,48.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03619,48.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03619,48.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03638,48.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03638,48.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03638,48.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03640,44.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03640,44.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03640,44.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03643,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03643,48.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03651,48.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03651,48.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03651,48.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03663,48.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03663,48.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03663,48.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03666,49.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03666,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03666,49.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03668,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03668,49.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03668,49.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03701,36.5,High,Academic,Academic mentoring and remedial classes,Pending
+STU03701,36.5,High,Motivation,Career counselling and motivation workshops,Pending
+STU03701,36.5,High,Support,Enrol in a student support and mentoring programme,Pending
+STU03704,48.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03704,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03704,48.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03704,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03718,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03721,44.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03721,44.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03721,44.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03726,43.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03726,43.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03726,43.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03732,49.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03732,49.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03732,49.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03750,48.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03750,48.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03751,45.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03751,45.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03775,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03775,49.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03798,33.5,High,Academic,Academic mentoring and remedial classes,Pending
+STU03798,33.5,High,Support,Enrol in a student support and mentoring programme,Pending
+STU03816,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03816,46.8,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03816,46.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03816,46.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03850,48.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03850,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03850,48.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03850,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03853,49.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03853,49.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03853,49.3,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03875,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03875,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03881,48.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03881,48.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03881,48.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03884,46.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03884,46.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03885,48.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03885,48.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03885,48.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03941,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03941,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03942,48.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03942,48.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03942,48.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03975,49.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03975,49.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03990,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03990,49.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU03990,49.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU03990,49.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU03993,39.5,High,Academic,Academic mentoring and remedial classes,Pending
+STU03993,39.5,High,Motivation,Career counselling and motivation workshops,Pending
+STU03993,39.5,High,Support,Enrol in a student support and mentoring programme,Pending
+STU03995,48.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU03995,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU03998,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04003,48.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04003,48.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04003,48.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04004,46.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04021,43.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04021,43.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04028,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04028,48.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04028,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04029,47.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04029,47.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04029,47.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04064,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04064,48.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04064,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04070,45.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04070,45.2,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04070,45.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04070,45.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04078,49.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04078,49.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04078,49.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04105,45.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04110,47.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04110,47.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04110,47.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04113,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04115,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04115,48.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04115,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04118,48.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04118,48.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04141,46.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04150,48.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04150,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04150,48.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04150,48.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04151,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04152,48.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04152,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04152,48.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04152,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04155,46.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04155,46.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04155,46.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04175,46.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04175,46.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04175,46.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04215,44.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04215,44.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04217,33.9,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04217,33.9,High,Academic,Academic mentoring and remedial classes,Pending
+STU04217,33.9,High,Support,Enrol in a student support and mentoring programme,Pending
+STU04228,34.9,High,Academic,Academic mentoring and remedial classes,Pending
+STU04228,34.9,High,Support,Enrol in a student support and mentoring programme,Pending
+STU04229,49.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04229,49.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04229,49.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04229,49.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04240,44.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04240,44.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04259,42.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04259,42.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04259,42.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04259,42.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04263,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04280,47.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04291,46.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04291,46.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04291,46.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04291,46.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04292,44.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04292,44.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04292,44.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04303,46.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04303,46.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04303,46.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04305,43.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04305,43.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04314,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04314,48.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04314,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04316,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04316,48.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04324,47.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04324,47.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04324,47.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04327,38.7,High,Motivation,Career counselling and motivation workshops,Pending
+STU04327,38.7,High,Support,Enrol in a student support and mentoring programme,Pending
+STU04328,48.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04328,48.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04328,48.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04328,48.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04367,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04367,49.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04367,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04368,46.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04368,46.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04375,50.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04375,50.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04375,50.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04375,50.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04377,47.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04377,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04377,47.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04377,47.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04377,47.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04395,47.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04395,47.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04395,47.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04395,47.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04417,49.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04417,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04417,49.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04442,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04442,49.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04458,45.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04458,45.1,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04458,45.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04463,47.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04463,47.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04470,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04470,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04471,44.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04471,44.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04471,44.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04472,45.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04472,45.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04476,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04476,49.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04476,49.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04489,44.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04489,44.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04489,44.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04490,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04490,49.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04504,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04504,48.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04512,49.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04512,49.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04534,49.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04534,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04534,49.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04584,38.9,High,Academic,Academic mentoring and remedial classes,Pending
+STU04584,38.9,High,Motivation,Career counselling and motivation workshops,Pending
+STU04584,38.9,High,Support,Enrol in a student support and mentoring programme,Pending
+STU04602,46.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04606,47.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04627,43.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04627,43.3,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04627,43.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04627,43.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04632,48.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04632,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04632,48.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04632,48.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04641,45.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04641,45.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04651,48.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04651,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04651,48.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04651,48.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04651,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04663,49.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04663,49.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04666,37.1,High,Academic,Academic mentoring and remedial classes,Pending
+STU04690,48.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04690,48.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04690,48.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04734,49.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04734,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04734,49.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04734,49.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04738,45.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04738,45.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04748,43.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04748,43.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04779,46.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04802,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04802,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04805,38.3,High,Academic,Academic mentoring and remedial classes,Pending
+STU04805,38.3,High,Motivation,Career counselling and motivation workshops,Pending
+STU04805,38.3,High,Support,Enrol in a student support and mentoring programme,Pending
+STU04818,47.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04818,47.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04819,48.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04819,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04819,48.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04823,48.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04823,48.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04827,44.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04827,44.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04827,44.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04827,44.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04831,46.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04831,46.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04831,46.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04831,46.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04831,46.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04852,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04852,49.8,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04852,49.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04854,42.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04854,42.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04870,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04870,48.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04875,49.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04875,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04875,49.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04875,49.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04875,49.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04883,41.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04883,41.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04883,41.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04890,47.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04890,47.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04890,47.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04892,46.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04892,46.3,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04892,46.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04898,45.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04898,45.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04898,45.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04902,46.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04902,46.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04902,46.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU04902,46.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04902,46.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04903,47.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04903,47.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04903,47.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04917,43.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04917,43.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04917,43.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04920,47.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04920,47.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04920,47.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04960,47.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04960,47.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04963,49.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04963,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04963,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04967,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04967,49.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04968,42.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU04968,42.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU04968,42.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU04968,42.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU04997,44.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05002,45.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05002,45.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05002,45.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05004,43.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05004,43.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05008,42.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05008,42.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05008,42.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05008,42.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05012,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05018,41.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05018,41.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05018,41.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05018,41.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05022,30.1,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05022,30.1,High,Academic,Academic mentoring and remedial classes,Pending
+STU05022,30.1,High,Family,Family counselling session on the value of higher education,Pending
+STU05022,30.1,High,Motivation,Career counselling and motivation workshops,Pending
+STU05022,30.1,High,Support,Enrol in a student support and mentoring programme,Pending
+STU05029,47.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05037,45.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05037,45.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05037,45.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05037,45.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05073,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05073,49.1,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05073,49.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05073,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05083,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05083,48.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05083,48.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05109,47.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05115,44.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05116,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05116,49.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05124,49.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05124,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05124,49.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05124,49.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05154,49.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05154,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05158,48.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05158,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05158,48.3,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05158,48.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05162,47.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05162,47.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05165,47.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05165,47.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05166,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05166,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05174,43.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05174,43.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05196,44.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05196,44.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05207,38.8,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05207,38.8,High,Academic,Academic mentoring and remedial classes,Pending
+STU05207,38.8,High,Support,Enrol in a student support and mentoring programme,Pending
+STU05231,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05231,49.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05231,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05238,40.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05238,40.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05275,45.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05275,45.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05275,45.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05275,45.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05307,47.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05323,42.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05323,42.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05330,48.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05330,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05330,48.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05330,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05350,46.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05359,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05359,47.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05359,47.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05361,45.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05361,45.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05366,42.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05366,42.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05366,42.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05366,42.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05392,46.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05392,46.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05392,46.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05392,46.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05418,49.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05418,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05418,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05423,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05423,46.8,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05423,46.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05425,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05425,48.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05425,48.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05428,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05428,49.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05428,49.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05432,46.7,Medium,General,General career counselling,Pending
+STU05466,48.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05466,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05466,48.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05482,48.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05482,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05482,48.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05482,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05487,43.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05487,43.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05487,43.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05513,45.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05513,45.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05533,47.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05533,47.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05533,47.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05544,46.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05544,46.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05544,46.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05544,46.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05550,48.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05550,48.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05559,42.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05559,42.8,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05559,42.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05559,42.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05561,49.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05561,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05561,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05567,46.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05567,46.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05567,46.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05569,43.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05569,43.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05569,43.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05570,44.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05570,44.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05570,44.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05570,44.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05581,39.4,High,Academic,Academic mentoring and remedial classes,Pending
+STU05581,39.4,High,Support,Enrol in a student support and mentoring programme,Pending
+STU05591,41.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05591,41.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05591,41.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05613,46.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05613,46.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05613,46.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05623,49.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05623,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05623,49.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05666,49.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05666,49.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05666,49.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05674,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05674,48.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05702,44.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05702,44.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05708,44.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05708,44.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05711,44.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05711,44.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05719,44.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05719,44.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05719,44.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05719,44.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05742,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05742,49.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05742,49.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05785,48.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05785,48.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05808,45.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05808,45.5,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05808,45.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05813,46.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05813,46.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05813,46.5,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05813,46.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05813,46.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05826,48.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05826,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05826,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05830,47.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05830,47.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05830,47.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05848,50.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05848,50.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05848,50.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05848,50.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05858,48.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05858,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05860,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05865,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05865,49.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05865,49.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05884,49.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05884,49.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05887,49.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05887,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05887,49.1,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05894,44.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05894,44.5,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05901,46.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05901,46.3,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05901,46.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05914,40.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05914,40.5,Medium,Family,Family counselling session on the value of higher education,Pending
+STU05923,35.9,High,Academic,Academic mentoring and remedial classes,Pending
+STU05923,35.9,High,Family,Family counselling session on the value of higher education,Pending
+STU05923,35.9,High,Support,Enrol in a student support and mentoring programme,Pending
+STU05932,44.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05932,44.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05932,44.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05935,46.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05935,46.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05935,46.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05958,47.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05971,45.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05971,45.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05983,41.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU05983,41.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU05983,41.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05983,41.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU05997,45.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU05997,45.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06022,48.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06022,48.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06024,49.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06024,49.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06024,49.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06029,48.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06029,48.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06031,48.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06031,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06031,48.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06038,44.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06038,44.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06050,48.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06050,48.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06050,48.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06050,48.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06064,48.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06064,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06064,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06067,47.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06067,47.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06073,41.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06073,41.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06075,47.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06075,47.5,Medium,Family,Family counselling session on the value of higher education,Pending
+STU06075,47.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06075,47.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06076,46.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06076,46.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06076,46.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06076,46.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06100,50.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06112,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06112,49.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06112,49.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06117,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06117,49.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU06117,49.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06122,49.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06122,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06122,49.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06139,46.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06139,46.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU06139,46.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06175,45.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06175,45.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06175,45.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06200,49.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06200,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06200,49.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06210,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06210,48.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06233,46.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06233,46.2,Medium,Family,Family counselling session on the value of higher education,Pending
+STU06233,46.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06233,46.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06240,47.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06240,47.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU06240,47.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06240,47.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06247,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06247,49.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06266,45.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06266,45.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06266,45.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06279,48.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06279,48.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06308,36.6,High,Academic,Academic mentoring and remedial classes,Pending
+STU06308,36.6,High,Motivation,Career counselling and motivation workshops,Pending
+STU06308,36.6,High,Support,Enrol in a student support and mentoring programme,Pending
+STU06312,45.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06312,45.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06312,45.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06328,48.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06328,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06337,45.9,Medium,General,General career counselling,Pending
+STU06340,43.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06340,43.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06340,43.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06343,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06343,49.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06361,42.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06361,42.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06361,42.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06365,49.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06365,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06365,49.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06379,42.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06389,46.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06389,46.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06401,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06401,46.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06401,46.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06415,45.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06415,45.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06431,47.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06431,47.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06431,47.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06436,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06436,49.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06436,49.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06484,46.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06506,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06506,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06545,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06545,48.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06545,48.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06549,47.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06549,47.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06549,47.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06564,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06564,49.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06577,46.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06577,46.1,Medium,Family,Family counselling session on the value of higher education,Pending
+STU06577,46.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06577,46.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06583,49.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06583,49.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06583,49.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06583,49.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06599,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06599,49.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06603,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06624,39.4,High,Academic,Academic mentoring and remedial classes,Pending
+STU06624,39.4,High,Motivation,Career counselling and motivation workshops,Pending
+STU06624,39.4,High,Support,Enrol in a student support and mentoring programme,Pending
+STU06652,43.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06652,43.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06671,47.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06688,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06688,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06696,47.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06696,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06696,47.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU06696,47.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06696,47.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06701,46.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06701,46.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06701,46.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06703,46.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06703,46.2,Medium,Family,Family counselling session on the value of higher education,Pending
+STU06703,46.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06708,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06708,49.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06724,43.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06724,43.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06724,43.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06724,43.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06733,42.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06733,42.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06749,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06749,48.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06749,48.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06778,31.3,High,Academic,Academic mentoring and remedial classes,Pending
+STU06778,31.3,High,Motivation,Career counselling and motivation workshops,Pending
+STU06779,39.4,High,Academic,Academic mentoring and remedial classes,Pending
+STU06779,39.4,High,Support,Enrol in a student support and mentoring programme,Pending
+STU06782,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06782,48.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06818,48.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06818,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06832,46.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06832,46.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06846,44.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06846,44.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06846,44.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06860,41.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06860,41.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06860,41.8,Medium,Family,Family counselling session on the value of higher education,Pending
+STU06860,41.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06867,44.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU06867,44.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06876,47.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06876,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06876,47.4,Medium,Family,Family counselling session on the value of higher education,Pending
+STU06876,47.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06876,47.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06889,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06889,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06895,44.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06895,44.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06895,44.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU06895,44.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06895,44.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06899,46.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06899,46.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06916,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06916,49.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06916,49.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06925,39.0,High,Academic,Academic mentoring and remedial classes,Pending
+STU06925,39.0,High,Motivation,Career counselling and motivation workshops,Pending
+STU06948,44.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06948,44.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06948,44.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06956,45.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06956,45.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06956,45.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06971,46.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06971,46.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06971,46.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06979,47.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06979,47.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06979,47.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06983,45.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU06983,45.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06996,49.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06996,49.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU06999,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU06999,49.5,Medium,Family,Family counselling session on the value of higher education,Pending
+STU06999,49.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU06999,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07001,49.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07001,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07001,49.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07001,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07002,43.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07002,43.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07002,43.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07014,49.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07014,49.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU07014,49.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07016,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07016,47.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07016,47.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07033,43.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07033,43.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07056,46.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07056,46.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07056,46.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07061,44.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07061,44.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07061,44.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07062,44.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07062,44.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07077,43.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07077,43.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07077,43.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07078,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07078,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07082,42.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07082,42.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07082,42.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07106,48.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07106,48.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07106,48.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07106,48.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07143,45.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07155,49.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07155,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07155,49.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07155,49.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07165,49.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07165,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07165,49.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07165,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07167,48.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07167,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07167,48.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07168,43.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07168,43.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU07168,43.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07168,43.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07169,47.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07169,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07169,47.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07186,39.5,High,Academic,Academic mentoring and remedial classes,Pending
+STU07186,39.5,High,Motivation,Career counselling and motivation workshops,Pending
+STU07186,39.5,High,Support,Enrol in a student support and mentoring programme,Pending
+STU07192,46.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07192,46.2,Medium,Family,Family counselling session on the value of higher education,Pending
+STU07192,46.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07192,46.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07193,48.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07193,48.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU07193,48.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07193,48.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07194,44.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07194,44.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07194,44.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07216,46.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07216,46.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07216,46.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07227,47.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07227,47.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07251,34.5,High,Academic,Academic mentoring and remedial classes,Pending
+STU07263,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07263,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07279,47.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07279,47.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07279,47.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07287,45.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07287,45.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07316,47.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07316,47.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU07316,47.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07316,47.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07323,44.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07323,44.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07339,40.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07339,40.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07339,40.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07369,44.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07407,42.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07420,49.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07420,49.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07420,49.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07429,37.1,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07429,37.1,High,Academic,Academic mentoring and remedial classes,Pending
+STU07429,37.1,High,Motivation,Career counselling and motivation workshops,Pending
+STU07429,37.1,High,Support,Enrol in a student support and mentoring programme,Pending
+STU07432,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07432,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07433,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07433,49.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU07433,49.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07437,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07437,46.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07453,45.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07453,45.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07453,45.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07453,45.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07474,49.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07474,49.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07474,49.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07478,42.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07478,42.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07478,42.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07479,47.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07479,47.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07479,47.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07479,47.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07483,45.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07483,45.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07490,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07490,48.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07490,48.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07524,47.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07524,47.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07524,47.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07524,47.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07525,47.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07525,47.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07529,43.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07529,43.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07529,43.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07551,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07551,48.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU07551,48.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07551,48.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07566,48.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07566,48.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07581,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07581,49.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07581,49.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07617,45.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07617,45.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07628,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07628,48.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07628,48.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07633,41.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07633,41.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07650,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07650,49.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07650,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07651,45.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07651,45.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07651,45.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07657,40.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07657,40.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07657,40.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07658,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07658,47.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07658,47.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07666,47.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07666,47.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07673,40.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07673,40.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07676,48.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07676,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07676,48.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU07676,48.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07677,45.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07677,45.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07677,45.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07686,46.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07686,46.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07686,46.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07686,46.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07694,43.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07694,43.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07694,43.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07694,43.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07697,49.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07697,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07703,46.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07703,46.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07703,46.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07721,48.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07721,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07733,49.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07739,43.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07753,39.7,High,Academic,Academic mentoring and remedial classes,Pending
+STU07753,39.7,High,Motivation,Career counselling and motivation workshops,Pending
+STU07787,49.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07787,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07787,49.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07797,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07797,49.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07801,44.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07809,47.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07809,47.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07835,49.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07835,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07835,49.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07844,45.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07856,45.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07856,45.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07856,45.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07879,43.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07879,43.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07879,43.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07894,44.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07894,44.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07894,44.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07916,48.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07916,48.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07949,49.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07949,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07949,49.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU07949,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07968,43.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07968,43.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07968,43.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07976,47.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07976,47.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU07989,45.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU07989,45.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU07991,48.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU07991,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08019,42.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08019,42.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08028,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08028,46.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08037,45.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08037,45.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08037,45.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08037,45.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08045,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08045,49.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU08045,49.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08046,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08046,49.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08046,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08054,48.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08054,48.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08054,48.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08076,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08076,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08100,35.4,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08100,35.4,High,Academic,Academic mentoring and remedial classes,Pending
+STU08100,35.4,High,Motivation,Career counselling and motivation workshops,Pending
+STU08100,35.4,High,Support,Enrol in a student support and mentoring programme,Pending
+STU08118,49.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08118,49.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08118,49.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08142,45.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08142,45.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08148,49.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08148,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08152,48.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08152,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08152,48.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08152,48.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08184,42.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08184,42.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08184,42.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08184,42.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08191,48.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08191,48.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08201,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08201,48.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08203,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08203,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08221,47.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08221,47.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08226,39.1,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08226,39.1,High,Academic,Academic mentoring and remedial classes,Pending
+STU08226,39.1,High,Motivation,Career counselling and motivation workshops,Pending
+STU08226,39.1,High,Support,Enrol in a student support and mentoring programme,Pending
+STU08261,48.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08261,48.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08261,48.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08276,47.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08276,47.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08306,45.2,Medium,General,General career counselling,Pending
+STU08315,47.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08315,47.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08315,47.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08318,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08318,48.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU08318,48.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08318,48.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08324,49.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08324,49.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08330,43.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08330,43.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08330,43.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08343,44.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08343,44.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08346,39.8,High,Academic,Academic mentoring and remedial classes,Pending
+STU08346,39.8,High,Family,Family counselling session on the value of higher education,Pending
+STU08359,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08359,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08360,46.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08360,46.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08360,46.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08401,48.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08401,48.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08419,41.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08419,41.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08421,48.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08421,48.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08421,48.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08437,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08437,48.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08463,47.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08463,47.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08463,47.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08467,45.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08467,45.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08467,45.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08471,35.9,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08471,35.9,High,Academic,Academic mentoring and remedial classes,Pending
+STU08471,35.9,High,Support,Enrol in a student support and mentoring programme,Pending
+STU08480,35.0,High,Academic,Academic mentoring and remedial classes,Pending
+STU08480,35.0,High,Support,Enrol in a student support and mentoring programme,Pending
+STU08491,49.9,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08491,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08516,36.5,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08516,36.5,High,Motivation,Career counselling and motivation workshops,Pending
+STU08516,36.5,High,Support,Enrol in a student support and mentoring programme,Pending
+STU08524,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08535,48.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08535,48.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08535,48.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08541,46.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08541,46.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08541,46.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08545,45.4,Medium,General,General career counselling,Pending
+STU08556,47.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08556,47.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08594,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08594,47.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08594,47.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08604,38.7,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08604,38.7,High,Academic,Academic mentoring and remedial classes,Pending
+STU08604,38.7,High,Motivation,Career counselling and motivation workshops,Pending
+STU08604,38.7,High,Support,Enrol in a student support and mentoring programme,Pending
+STU08623,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08625,43.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08625,43.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08641,50.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08641,50.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08666,44.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08666,44.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU08666,44.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08666,44.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08714,48.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08714,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08714,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08716,34.0,High,Academic,Academic mentoring and remedial classes,Pending
+STU08716,34.0,High,Motivation,Career counselling and motivation workshops,Pending
+STU08718,49.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08718,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08718,49.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08741,48.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08741,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08748,42.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08748,42.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU08748,42.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08752,32.4,High,Academic,Academic mentoring and remedial classes,Pending
+STU08752,32.4,High,Motivation,Career counselling and motivation workshops,Pending
+STU08752,32.4,High,Support,Enrol in a student support and mentoring programme,Pending
+STU08797,44.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08797,44.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU08797,44.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08797,44.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08802,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08802,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08808,34.7,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08808,34.7,High,Academic,Academic mentoring and remedial classes,Pending
+STU08808,34.7,High,Family,Family counselling session on the value of higher education,Pending
+STU08808,34.7,High,Motivation,Career counselling and motivation workshops,Pending
+STU08823,44.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08823,44.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08823,44.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08844,48.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08844,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08848,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08848,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08849,40.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08849,40.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08849,40.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08849,40.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08853,48.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08853,48.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08853,48.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08860,43.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08860,43.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08860,43.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08860,43.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08861,41.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08861,41.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08861,41.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08861,41.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08863,47.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08863,47.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08863,47.1,Medium,Family,Family counselling session on the value of higher education,Pending
+STU08863,47.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08863,47.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08872,45.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08872,45.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU08872,45.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08872,45.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08890,46.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08890,46.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08890,46.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08940,44.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08940,44.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08942,45.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08942,45.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08946,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08946,47.4,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08946,47.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08961,46.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08961,46.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08961,46.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08961,46.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08963,45.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08963,45.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08967,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08967,48.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08978,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08978,49.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU08987,48.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU08987,48.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU08999,48.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU08999,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU08999,48.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09055,46.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09055,46.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09055,46.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09072,48.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09072,48.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09072,48.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09075,40.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09075,40.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09075,40.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09094,47.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09094,47.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09106,47.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09106,47.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09106,47.5,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09106,47.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09106,47.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09122,44.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09122,44.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09122,44.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09139,38.6,High,Academic,Academic mentoring and remedial classes,Pending
+STU09139,38.6,High,Motivation,Career counselling and motivation workshops,Pending
+STU09147,44.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09147,44.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09181,48.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09181,48.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09201,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09201,48.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09207,48.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09207,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09207,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09215,49.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09215,49.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09215,49.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09215,49.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09234,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09241,45.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09241,45.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09267,46.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09267,46.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09267,46.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09274,47.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09274,47.1,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09274,47.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09274,47.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09286,40.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09286,40.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09296,43.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09296,43.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09322,49.5,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09322,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09322,49.5,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09339,47.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09339,47.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09352,42.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09352,42.1,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09352,42.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09381,45.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09381,45.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09381,45.8,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09381,45.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09403,43.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09403,43.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09403,43.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09403,43.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09416,49.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09416,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09416,49.1,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09416,49.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09416,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09417,49.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09421,48.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09421,48.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09432,44.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09432,44.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09432,44.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09452,46.3,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09456,46.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09456,46.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09456,46.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09461,43.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09461,43.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09462,37.5,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09462,37.5,High,Academic,Academic mentoring and remedial classes,Pending
+STU09462,37.5,High,Motivation,Career counselling and motivation workshops,Pending
+STU09462,37.5,High,Support,Enrol in a student support and mentoring programme,Pending
+STU09463,49.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09463,49.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09463,49.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09470,45.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09470,45.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09470,45.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09472,48.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09472,48.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09483,48.8,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09483,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09483,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09484,48.3,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09484,48.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09484,48.3,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09484,48.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09484,48.3,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09491,48.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09491,48.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09491,48.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09497,46.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09497,46.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09509,49.6,Medium,General,General career counselling,Pending
+STU09510,46.2,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09510,46.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09510,46.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09510,46.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09517,42.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09517,42.6,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09517,42.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09537,38.1,High,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09537,38.1,High,Academic,Academic mentoring and remedial classes,Pending
+STU09538,40.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09538,40.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09542,46.3,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09542,46.3,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09545,47.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09545,47.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09545,47.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09559,43.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09559,43.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09559,43.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09566,49.1,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09566,49.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09566,49.1,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09566,49.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09567,42.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09567,42.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09573,49.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09573,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09573,49.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09597,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09597,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09612,47.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09612,47.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09612,47.2,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09615,46.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09615,46.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09627,48.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09627,48.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09627,48.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09649,48.4,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09649,48.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09649,48.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09657,47.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09657,47.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09666,44.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09676,43.6,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09676,43.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09676,43.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09694,40.0,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09694,40.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09694,40.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09694,40.0,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09699,46.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09706,44.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09743,50.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09743,50.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09743,50.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09756,46.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09756,46.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09771,48.4,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09771,48.4,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09777,37.9,High,Academic,Academic mentoring and remedial classes,Pending
+STU09777,37.9,High,Motivation,Career counselling and motivation workshops,Pending
+STU09792,46.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09792,46.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09792,46.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09821,43.1,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09821,43.1,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09831,44.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09837,42.2,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09837,42.2,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09843,42.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09843,42.7,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09860,45.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09860,45.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09860,45.9,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09866,49.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09879,49.5,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09879,49.5,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09893,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09893,49.8,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09893,49.8,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09893,49.8,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09898,47.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09898,47.6,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09898,47.6,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09902,45.7,Medium,Financial,"Scholarship, education-loan and fee-support guidance",Pending
+STU09902,45.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09902,45.7,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09902,45.7,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09925,47.0,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09925,47.0,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09925,47.0,Medium,Support,Enrol in a student support and mentoring programme,Pending
+STU09927,47.6,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09942,49.7,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09956,49.8,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09962,49.9,Medium,Academic,Academic mentoring and remedial classes,Pending
+STU09962,49.9,Medium,Family,Family counselling session on the value of higher education,Pending
+STU09962,49.9,Medium,Motivation,Career counselling and motivation workshops,Pending
+STU09962,49.9,Medium,Support,Enrol in a student support and mentoring programme,Pending

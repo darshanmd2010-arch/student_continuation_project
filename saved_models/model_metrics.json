@@ -1,0 +1,258 @@
+{
+    "best_model": "Random Forest",
+    "classes": [
+        "Dropout",
+        "Enrolled",
+        "Graduate"
+    ],
+    "feature_columns": [
+        "Marital status",
+        "Application mode",
+        "Application order",
+        "Course",
+        "Daytime/evening attendance",
+        "Previous qualification",
+        "Nationality",
+        "Mother's qualification",
+        "Father's qualification",
+        "Mother's occupation",
+        "Father's occupation",
+        "Displaced",
+        "Educational special needs",
+        "Debtor",
+        "Tuition fees up to date",
+        "Gender",
+        "Scholarship holder",
+        "Age at enrollment",
+        "International",
+        "Curricular units credited",
+        "Curricular units enrolled",
+        "Curricular units evaluations",
+        "Curricular units approved",
+        "Curricular units grade",
+        "Unemployment rate",
+        "Inflation rate",
+        "GDP"
+    ],
+    "top_features": [
+        {
+            "feature": "Curricular units approved",
+            "importance": 0.2409
+        },
+        {
+            "feature": "Curricular units grade",
+            "importance": 0.1583
+        },
+        {
+            "feature": "Tuition fees up to date",
+            "importance": 0.069
+        },
+        {
+            "feature": "Curricular units evaluations",
+            "importance": 0.0669
+        },
+        {
+            "feature": "Age at enrollment",
+            "importance": 0.0518
+        },
+        {
+            "feature": "Course",
+            "importance": 0.047
+        },
+        {
+            "feature": "Curricular units enrolled",
+            "importance": 0.0392
+        },
+        {
+            "feature": "Father's occupation",
+            "importance": 0.0338
+        },
+        {
+            "feature": "Mother's occupation",
+            "importance": 0.0318
+        },
+        {
+            "feature": "Application mode",
+            "importance": 0.0289
+        }
+    ],
+    "models_comparison": {
+        "Random Forest": {
+            "accuracy": 0.7819,
+            "precision_weighted": 0.7712,
+            "recall_weighted": 0.7819,
+            "f1_weighted": 0.7665,
+            "precision_macro": 0.7485,
+            "recall_macro": 0.6918,
+            "f1_macro": 0.7058,
+            "confusion_matrix": [
+                [
+                    213,
+                    24,
+                    47
+                ],
+                [
+                    37,
+                    60,
+                    62
+                ],
+                [
+                    14,
+                    9,
+                    419
+                ]
+            ],
+            "classification_report": {
+                "Dropout": {
+                    "precision": 0.8068181818181818,
+                    "recall": 0.75,
+                    "f1-score": 0.7773722627737226,
+                    "support": 284.0
+                },
+                "Enrolled": {
+                    "precision": 0.6451612903225806,
+                    "recall": 0.37735849056603776,
+                    "f1-score": 0.47619047619047616,
+                    "support": 159.0
+                },
+                "Graduate": {
+                    "precision": 0.7935606060606061,
+                    "recall": 0.9479638009049773,
+                    "f1-score": 0.8639175257731959,
+                    "support": 442.0
+                },
+                "accuracy": 0.7819209039548023,
+                "macro avg": {
+                    "precision": 0.7485133594004562,
+                    "recall": 0.6917740971570051,
+                    "f1-score": 0.7058267549124649,
+                    "support": 885.0
+                },
+                "weighted avg": {
+                    "precision": 0.7711534425722506,
+                    "recall": 0.7819209039548023,
+                    "f1-score": 0.7664853725805373,
+                    "support": 885.0
+                }
+            }
+        },
+        "Decision Tree": {
+            "accuracy": 0.7571,
+            "precision_weighted": 0.7414,
+            "recall_weighted": 0.7571,
+            "f1_weighted": 0.7379,
+            "precision_macro": 0.7059,
+            "recall_macro": 0.6558,
+            "f1_macro": 0.6665,
+            "confusion_matrix": [
+                [
+                    202,
+                    32,
+                    50
+                ],
+                [
+                    33,
+                    49,
+                    77
+                ],
+                [
+                    12,
+                    11,
+                    419
+                ]
+            ],
+            "classification_report": {
+                "Dropout": {
+                    "precision": 0.8178137651821862,
+                    "recall": 0.7112676056338029,
+                    "f1-score": 0.7608286252354048,
+                    "support": 284.0
+                },
+                "Enrolled": {
+                    "precision": 0.532608695652174,
+                    "recall": 0.3081761006289308,
+                    "f1-score": 0.3904382470119522,
+                    "support": 159.0
+                },
+                "Graduate": {
+                    "precision": 0.7673992673992674,
+                    "recall": 0.9479638009049773,
+                    "f1-score": 0.8481781376518218,
+                    "support": 442.0
+                },
+                "accuracy": 0.7570621468926554,
+                "macro avg": {
+                    "precision": 0.7059405760778757,
+                    "recall": 0.655802502389237,
+                    "f1-score": 0.666481669966393,
+                    "support": 885.0
+                },
+                "weighted avg": {
+                    "precision": 0.7413947662270199,
+                    "recall": 0.7570621468926554,
+                    "f1-score": 0.7379093194167917,
+                    "support": 885.0
+                }
+            }
+        },
+        "Logistic Regression": {
+            "accuracy": 0.713,
+            "precision_weighted": 0.6747,
+            "recall_weighted": 0.713,
+            "f1_weighted": 0.6815,
+            "precision_macro": 0.6187,
+            "recall_macro": 0.5954,
+            "f1_macro": 0.5891,
+            "confusion_matrix": [
+                [
+                    205,
+                    24,
+                    55
+                ],
+                [
+                    50,
+                    25,
+                    84
+                ],
+                [
+                    24,
+                    17,
+                    401
+                ]
+            ],
+            "classification_report": {
+                "Dropout": {
+                    "precision": 0.7347670250896058,
+                    "recall": 0.721830985915493,
+                    "f1-score": 0.7282415630550622,
+                    "support": 284.0
+                },
+                "Enrolled": {
+                    "precision": 0.3787878787878788,
+                    "recall": 0.15723270440251572,
+                    "f1-score": 0.2222222222222222,
+                    "support": 159.0
+                },
+                "Graduate": {
+                    "precision": 0.7425925925925926,
+                    "recall": 0.9072398190045249,
+                    "f1-score": 0.8167006109979633,
+                    "support": 442.0
+                },
+                "accuracy": 0.7129943502824859,
+                "macro avg": {
+                    "precision": 0.6187158321566923,
+                    "recall": 0.5954345031075112,
+                    "f1-score": 0.5890547987584159,
+                    "support": 885.0
+                },
+                "weighted avg": {
+                    "precision": 0.6747198121792618,
+                    "recall": 0.7129943502824859,
+                    "f1-score": 0.6815091607933004,
+                    "support": 885.0
+                }
+            }
+        }
+    }
+}

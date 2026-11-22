@@ -1,0 +1,512 @@
+{% extends "base.html" %}
+
+{% block title %}Student Higher Education Registration & Survey{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <!-- Form Header Card -->
+            <div class="text-center mb-4">
+                <span class="badge bg-primary px-3 py-2 rounded-pill fw-bold mb-2">Student Survey Portal</span>
+                <h2 class="fw-bold text-dark">Higher Education Continuation Registration</h2>
+                <p class="text-muted max-w-700 mx-auto">
+                    Please provide your authentic academic profile and future educational intentions.
+                    The system will securely store your record and generate personalized counselling guidance.
+                </p>
+            </div>
+
+            <form action="{{ url_for('student.register') }}" method="POST" id="studentSurveyForm" novalidate>
+                <!-- 1. Basic Student Information -->
+                <div class="form-step-card shadow-sm mb-4">
+                    <h4 class="form-section-title">
+                        <i class="bi bi-person-vcard text-primary"></i> 1. Basic Student Information
+                    </h4>
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Student ID (Auto-Generated) <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control bg-light fw-bold text-primary" name="student_id" value="{{ next_id }}" readonly required>
+                            <div class="form-text">Unique system primary key.</div>
+                        </div>
+                        <div class="col-md-5">
+                            <label class="form-label fw-bold">Full Name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" name="student_name" placeholder="e.g. Darshan Kumar" required>
+                        </div>
+                        <div class="col-md-3">
+                            <label class="form-label fw-bold">Age <span class="text-danger">*</span></label>
+                            <input type="number" class="form-control" name="age" min="17" max="60" value="21" required>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Gender <span class="text-danger">*</span></label>
+                            <select class="form-select" name="gender" required>
+                                <option value="Male" selected>Male</option>
+                                <option value="Female">Female</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Email Address <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" name="email" placeholder="name@college.edu.in" required>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Mobile Number <span class="text-danger">*</span></label>
+                            <input type="tel" class="form-control" name="mobile_number" placeholder="+91 9876543210" required>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Current Qualification <span class="text-danger">*</span></label>
+                            <select class="form-select" name="current_qualification" required>
+                                <option value="BCA (Bachelor of Computer Applications)" selected>BCA (Computer Applications)</option>
+                                <option value="B.Sc (Computer Science)">B.Sc (Computer Science)</option>
+                                <option value="B.Tech (Information Technology / CS)">B.Tech (IT / CSE)</option>
+                                <option value="B.Sc (Information Science)">B.Sc (Information Science)</option>
+                                <option value="B.Com (Computer Applications)">B.Com (Computer Applications)</option>
+                                <option value="BBA (Information Systems)">BBA (Information Systems)</option>
+                                <option value="Other">Other Undergraduate Degree</option>
+                            </select>
+                        </div>
+                        <div class="col-md-5">
+                            <label class="form-label fw-bold">College / Institution Name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" name="college_name" placeholder="e.g. Bangalore Institute of Technology" required>
+                        </div>
+                        <div class="col-md-3">
+                            <label class="form-label fw-bold">Graduation Year <span class="text-danger">*</span></label>
+                            <select class="form-select" name="graduation_year" required>
+                                <option value="2024">2024</option>
+                                <option value="2025">2025</option>
+                                <option value="2026" selected>2026</option>
+                                <option value="2027">2027</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">District <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" name="district" placeholder="e.g. Bengaluru Urban" required>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">State <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" name="state" value="Karnataka" required>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Residential Address</label>
+                            <input type="text" class="form-control" name="address" placeholder="Door No, Street, City">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Core Continuation Decision Selection -->
+                <div class="form-step-card shadow-sm mb-4 border-2 border-primary">
+                    <h4 class="form-section-title">
+                        <i class="bi bi-question-circle-fill text-primary"></i> 2. Higher Education Decision
+                    </h4>
+                    <p class="fw-bold fs-5 mb-3 text-dark text-center">
+                        Do you want to continue your higher education (e.g. MCA, MBA, M.Sc, M.Tech)?
+                    </p>
+
+                    <div class="row g-3 justify-content-center">
+                        <!-- Option 1: YES -->
+                        <div class="col-md-4">
+                            <div class="choice-selector-box choice-card" data-choice="Yes">
+                                <div class="form-check text-start">
+                                    <input class="form-check-input" type="radio" name="higher_education_decision" id="choiceYes" value="Yes" required>
+                                    <label class="form-check-label fw-bold text-success fs-5" for="choiceYes">
+                                        <i class="bi bi-check-circle-fill me-1"></i> Yes, I want to continue.
+                                    </label>
+                                </div>
+                                <p class="text-muted small mt-2 mb-0">I plan to enroll in a postgraduate Master's degree program.</p>
+                            </div>
+                        </div>
+
+                        <!-- Option 2: NO -->
+                        <div class="col-md-4">
+                            <div class="choice-selector-box choice-card" data-choice="No">
+                                <div class="form-check text-start">
+                                    <input class="form-check-input" type="radio" name="higher_education_decision" id="choiceNo" value="No">
+                                    <label class="form-check-label fw-bold text-danger fs-5" for="choiceNo">
+                                        <i class="bi bi-x-circle-fill me-1"></i> No, I don't want to continue.
+                                    </label>
+                                </div>
+                                <p class="text-muted small mt-2 mb-0">I intend to seek employment or stop after my undergraduate degree.</p>
+                            </div>
+                        </div>
+
+                        <!-- Option 3: NOT SURE -->
+                        <div class="col-md-4">
+                            <div class="choice-selector-box choice-card" data-choice="Not Sure">
+                                <div class="form-check text-start">
+                                    <input class="form-check-input" type="radio" name="higher_education_decision" id="choiceNotSure" value="Not Sure">
+                                    <label class="form-check-label fw-bold text-warning-emphasis fs-5" for="choiceNotSure">
+                                        <i class="bi bi-question-diamond-fill me-1"></i> I am not sure.
+                                    </label>
+                                </div>
+                                <p class="text-muted small mt-2 mb-0">I am currently undecided or exploring available options.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Dynamic Section: CONTINUE HIGHER EDUCATION (YES) -->
+                <div id="section-continue" class="form-step-card shadow-sm mb-4 border-2 border-success" style="display: none;">
+                    <div class="d-flex align-items-center justify-content-between border-bottom pb-2 mb-4">
+                        <h4 class="form-section-title mb-0 border-0 p-0 text-success">
+                            <i class="bi bi-mortarboard-fill me-2"></i> Higher Education Preferences & Goals
+                        </h4>
+                        <span class="badge bg-success-subtle text-success border border-success px-3 py-2 fw-bold">YES Branch</span>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold">Preferred Degree <span class="text-danger">*</span></label>
+                            <select class="form-select" name="pref_degree" data-dynamic-required="true">
+                                <option value="MCA" selected>MCA (Master of Computer Applications)</option>
+                                <option value="MBA">MBA (Master of Business Administration)</option>
+                                <option value="MSc">M.Sc (Computer Science / Data Science)</option>
+                                <option value="MCom">M.Com (Finance / Analytics)</option>
+                                <option value="MA">MA (Master of Arts)</option>
+                                <option value="Other">Other Postgraduate Program</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold">Preferred Higher Education Course <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" name="pref_course" placeholder="e.g. Master of Computer Applications (AI & Data Science)" data-dynamic-required="true">
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Preferred College Type</label>
+                            <select class="form-select" name="pref_college_type">
+                                <option value="Government" selected>Government / University Campus</option>
+                                <option value="Private">Private / Autonomous Institution</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Preferred Study Mode</label>
+                            <select class="form-select" name="pref_study_mode">
+                                <option value="Regular" selected>Regular (Full-Time Classroom)</option>
+                                <option value="Distance">Distance Education (Open University)</option>
+                                <option value="Online">Online Degree (UGC-DEB Accredited)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Preferred Study Location</label>
+                            <select class="form-select" name="pref_location">
+                                <option value="Same City" selected>Same City / District</option>
+                                <option value="Other City">Other City (Relocation)</option>
+                                <option value="Abroad">Abroad / Overseas University</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Primary Funding Source</label>
+                            <select class="form-select" name="funding_source">
+                                <option value="Family" selected>Family Financial Support</option>
+                                <option value="Scholarship">Government / Merit Scholarship</option>
+                                <option value="Education Loan">Bank Education Loan</option>
+                                <option value="Self-funded">Self-funded (Savings/Part-time)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Admission Status</label>
+                            <select class="form-select" name="admission_status">
+                                <option value="Not Applied" selected>Not Applied Yet (Preparing for exams)</option>
+                                <option value="Applied">Application Submitted / Awaiting Entrance</option>
+                                <option value="Admitted">Admitted / Seat Confirmed</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold">Expected Admission Year</label>
+                            <select class="form-select" name="expected_admission_year">
+                                <option value="2026" selected>2026</option>
+                                <option value="2027">2027</option>
+                            </select>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label fw-bold">Primary Reason for Continuing Higher Education</label>
+                            <textarea class="form-control" name="continue_reason" rows="2" placeholder="e.g., To specialize in Machine Learning and secure high-paying software architecture roles in tier-1 product companies."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Dynamic Section: NOT CONTINUING HIGHER EDUCATION (NO) -->
+                <div id="section-not-continue" class="form-step-card shadow-sm mb-4 border-2 border-danger" style="display: none;">
+                    <div class="d-flex align-items-center justify-content-between border-bottom pb-2 mb-4">
+                        <h4 class="form-section-title mb-0 border-0 p-0 text-danger">
+                            <i class="bi bi-x-octagon-fill me-2"></i> Reasons for Not Continuing Higher Education
+                        </h4>
+                        <span class="badge bg-danger-subtle text-danger border border-danger px-3 py-2 fw-bold">NO Branch</span>
+                    </div>
+
+                    <p class="text-muted fw-bold mb-3">
+                        <i class="bi bi-info-circle me-1"></i> What are the reasons for not continuing higher education? (Select all that apply):
+                    </p>
+
+                    <div class="row g-3">
+                        <!-- Financial Reasons -->
+                        <div class="col-md-6">
+                            <div class="reason-category-box">
+                                <h6><i class="bi bi-cash-stack me-1"></i> Financial Reasons</h6>
+                                {% for r in reasons_catalog['Financial'] %}
+                                <div class="form-check mb-1">
+                                    <input class="form-check-input reason-item-check" type="checkbox" name="reasons" value="Financial::{{ r }}" id="fin_{{ loop.index }}" data-group="Financial">
+                                    <label class="form-check-label small" for="fin_{{ loop.index }}">{{ r }}</label>
+                                </div>
+                                {% endfor %}
+                                <div class="no-barrier-box">
+                                    <div class="form-check">
+                                        <input class="form-check-input text-success no-barrier-check" type="checkbox" name="no_problem_financial" value="yes" id="no_fin" data-group="Financial">
+                                        <label class="form-check-label small fw-bold text-success" for="no_fin">
+                                            <i class="bi bi-shield-check me-1"></i> I don't have this problem (No financial issues)
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Family Reasons -->
+                        <div class="col-md-6">
+                            <div class="reason-category-box">
+                                <h6><i class="bi bi-people-fill me-1"></i> Family Reasons</h6>
+                                {% for r in reasons_catalog['Family'] %}
+                                <div class="form-check mb-1">
+                                    <input class="form-check-input reason-item-check" type="checkbox" name="reasons" value="Family::{{ r }}" id="fam_{{ loop.index }}" data-group="Family">
+                                    <label class="form-check-label small" for="fam_{{ loop.index }}">{{ r }}</label>
+                                </div>
+                                {% endfor %}
+                                <div class="no-barrier-box">
+                                    <div class="form-check">
+                                        <input class="form-check-input text-success no-barrier-check" type="checkbox" name="no_problem_family" value="yes" id="no_fam" data-group="Family">
+                                        <label class="form-check-label small fw-bold text-success" for="no_fam">
+                                            <i class="bi bi-shield-check me-1"></i> I don't have this problem (No family issues)
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Academic Reasons -->
+                        <div class="col-md-6">
+                            <div class="reason-category-box">
+                                <h6><i class="bi bi-journal-x me-1"></i> Academic Reasons</h6>
+                                {% for r in reasons_catalog['Academic'] %}
+                                <div class="form-check mb-1">
+                                    <input class="form-check-input reason-item-check" type="checkbox" name="reasons" value="Academic::{{ r }}" id="acad_{{ loop.index }}" data-group="Academic">
+                                    <label class="form-check-label small" for="acad_{{ loop.index }}">{{ r }}</label>
+                                </div>
+                                {% endfor %}
+                                <div class="no-barrier-box">
+                                    <div class="form-check">
+                                        <input class="form-check-input text-success no-barrier-check" type="checkbox" name="no_problem_academic" value="yes" id="no_acad" data-group="Academic">
+                                        <label class="form-check-label small fw-bold text-success" for="no_acad">
+                                            <i class="bi bi-shield-check me-1"></i> I don't have this problem (No academic issues)
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Employment Reasons -->
+                        <div class="col-md-6">
+                            <div class="reason-category-box">
+                                <h6><i class="bi bi-briefcase-fill me-1"></i> Employment Reasons</h6>
+                                {% for r in reasons_catalog['Employment'] %}
+                                <div class="form-check mb-1">
+                                    <input class="form-check-input reason-item-check" type="checkbox" name="reasons" value="Employment::{{ r }}" id="emp_{{ loop.index }}" data-group="Employment">
+                                    <label class="form-check-label small" for="emp_{{ loop.index }}">{{ r }}</label>
+                                </div>
+                                {% endfor %}
+                                <div class="no-barrier-box">
+                                    <div class="form-check">
+                                        <input class="form-check-input text-success no-barrier-check" type="checkbox" name="no_problem_employment" value="yes" id="no_emp" data-group="Employment">
+                                        <label class="form-check-label small fw-bold text-success" for="no_emp">
+                                            <i class="bi bi-shield-check me-1"></i> I don't have this problem (No employment urgency)
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Personal Reasons -->
+                        <div class="col-md-6">
+                            <div class="reason-category-box">
+                                <h6><i class="bi bi-heart-pulse-fill me-1"></i> Personal Reasons</h6>
+                                {% for r in reasons_catalog['Personal'] %}
+                                <div class="form-check mb-1">
+                                    <input class="form-check-input reason-item-check" type="checkbox" name="reasons" value="Personal::{{ r }}" id="per_{{ loop.index }}" data-group="Personal">
+                                    <label class="form-check-label small" for="per_{{ loop.index }}">{{ r }}</label>
+                                </div>
+                                {% endfor %}
+                                <div class="no-barrier-box">
+                                    <div class="form-check">
+                                        <input class="form-check-input text-success no-barrier-check" type="checkbox" name="no_problem_personal" value="yes" id="no_per" data-group="Personal">
+                                        <label class="form-check-label small fw-bold text-success" for="no_per">
+                                            <i class="bi bi-shield-check me-1"></i> I don't have this problem (No personal/health issues)
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Institutional Reasons -->
+                        <div class="col-md-6">
+                            <div class="reason-category-box">
+                                <h6><i class="bi bi-building-x me-1"></i> Institutional Reasons</h6>
+                                {% for r in reasons_catalog['Institutional'] %}
+                                <div class="form-check mb-1">
+                                    <input class="form-check-input reason-item-check" type="checkbox" name="reasons" value="Institutional::{{ r }}" id="inst_{{ loop.index }}" data-group="Institutional">
+                                    <label class="form-check-label small" for="inst_{{ loop.index }}">{{ r }}</label>
+                                </div>
+                                {% endfor %}
+                                <div class="no-barrier-box">
+                                    <div class="form-check">
+                                        <input class="form-check-input text-success no-barrier-check" type="checkbox" name="no_problem_institutional" value="yes" id="no_inst" data-group="Institutional">
+                                        <label class="form-check-label small fw-bold text-success" for="no_inst">
+                                            <i class="bi bi-shield-check me-1"></i> I don't have this problem (No institutional/admission issues)
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Accessibility Reasons -->
+                        <div class="col-md-6">
+                            <div class="reason-category-box">
+                                <h6><i class="bi bi-geo-alt-fill me-1"></i> Accessibility Reasons</h6>
+                                {% for r in reasons_catalog['Accessibility'] %}
+                                <div class="form-check mb-1">
+                                    <input class="form-check-input reason-item-check" type="checkbox" name="reasons" value="Accessibility::{{ r }}" id="acc_{{ loop.index }}" data-group="Accessibility">
+                                    <label class="form-check-label small" for="acc_{{ loop.index }}">{{ r }}</label>
+                                </div>
+                                {% endfor %}
+                                <div class="no-barrier-box">
+                                    <div class="form-check">
+                                        <input class="form-check-input text-success no-barrier-check" type="checkbox" name="no_problem_accessibility" value="yes" id="no_acc" data-group="Accessibility">
+                                        <label class="form-check-label small fw-bold text-success" for="no_acc">
+                                            <i class="bi bi-shield-check me-1"></i> I don't have this problem (No travel/distance issues)
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Other Reasons -->
+                        <div class="col-md-6">
+                            <div class="reason-category-box">
+                                <h6><i class="bi bi-three-dots me-1"></i> Other Reasons</h6>
+                                {% for r in reasons_catalog['Other'] %}
+                                <div class="form-check mb-1">
+                                    <input class="form-check-input reason-item-check" type="checkbox" name="reasons" value="Other::{{ r }}" id="oth_{{ loop.index }}" data-group="Other">
+                                    <label class="form-check-label small" for="oth_{{ loop.index }}">{{ r }}</label>
+                                </div>
+                                {% endfor %}
+                                <div class="mt-2">
+                                    <label class="form-label small fw-bold mb-1">Other Specific Reason (Text Field):</label>
+                                    <input type="text" class="form-control form-control-sm" name="other_reason_text" placeholder="Specify any additional personal/situational reason">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional Questions for Non-Continuing Students -->
+                    <h5 class="fw-bold text-dark mt-4 mb-3 border-top pt-3">
+                        <i class="bi bi-patch-question-fill text-danger me-2"></i> Additional Diagnostic Questions
+                    </h5>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small">1. Are financial problems affecting your education?</label>
+                            <select class="form-select" name="financial_problems_affecting" id="select_financial_affecting">
+                                <option value="No" selected>No (I don't have financial problems)</option>
+                                <option value="Yes">Yes (Financial problems are affecting me)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small">2. Do you need to work to support your family?</label>
+                            <select class="form-select" name="need_to_work_for_family" id="select_need_work">
+                                <option value="No" selected>No (I don't have family financial obligations)</option>
+                                <option value="Yes">Yes (I need to work to support family)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small">3. Are you interested in higher education if you receive financial assistance?</label>
+                            <select class="form-select" name="interested_if_financial_aid" id="select_interest_finaid">
+                                <option value="No" selected>No (Financial aid is not needed)</option>
+                                <option value="Maybe">Maybe</option>
+                                <option value="Yes">Yes</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small">4. Would you continue if you received a scholarship?</label>
+                            <select class="form-select" name="would_continue_if_scholarship" id="select_interest_schol">
+                                <option value="No" selected>No (Scholarship is not needed)</option>
+                                <option value="Maybe">Maybe</option>
+                                <option value="Yes">Yes</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label fw-bold small">5. What type of support would encourage you to continue?</label>
+                            <input type="text" class="form-control" name="support_encouraging_continuation" placeholder="e.g. 100% tuition waiver, hostel stipend, evening classes, flexible exam schedules">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label fw-bold small">6. Additional comments (Optional)</label>
+                            <textarea class="form-control" name="additional_comments" rows="2" placeholder="Any further thoughts or suggestions for the university counselling cell"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Dynamic Section: NOT SURE (UNDECIDED) -->
+                <div id="section-not-sure" class="form-step-card shadow-sm mb-4 border-2 border-warning" style="display: none;">
+                    <div class="d-flex align-items-center justify-content-between border-bottom pb-2 mb-4">
+                        <h4 class="form-section-title mb-0 border-0 p-0 text-warning-emphasis">
+                            <i class="bi bi-question-diamond-fill me-2"></i> Decision Clarification & Guidance Needs
+                        </h4>
+                        <span class="badge bg-warning-subtle text-warning-emphasis border border-warning px-3 py-2 fw-bold">NOT SURE Branch</span>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <label class="form-label fw-bold">What makes you uncertain about continuing higher education?</label>
+                            <textarea class="form-control" name="not_sure_uncertainty_reasons" rows="2" placeholder="e.g. Confused between taking up an entry-level software job vs preparing for national MCA entrance examinations."></textarea>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold">Are you facing financial difficulties?</label>
+                            <select class="form-select" name="not_sure_financial_difficulties">
+                                <option value="Yes">Yes</option>
+                                <option value="No" selected>No</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold">Do you have access to proper career guidance?</label>
+                            <select class="form-select" name="not_sure_career_guidance">
+                                <option value="Yes">Yes</option>
+                                <option value="No" selected>No</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold">Are you interested in continuing if you receive institutional support?</label>
+                            <select class="form-select" name="not_sure_interest_with_support">
+                                <option value="Yes" selected>Yes</option>
+                                <option value="Maybe">Maybe</option>
+                                <option value="No">No</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold">What would encourage you to continue higher education?</label>
+                            <input type="text" class="form-control" name="not_sure_encouraging_factors" placeholder="e.g. Transparent placement reports, faculty counselling session, scholarship roadmap">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Submission Footer -->
+                <div class="text-center py-3">
+                    <button type="submit" class="btn btn-primary btn-lg px-5 fw-bold shadow">
+                        <i class="bi bi-cloud-arrow-up-fill me-2"></i> Submit Student Survey & Generate Advisory
+                    </button>
+                    <div class="mt-2 text-muted small">
+                        <i class="bi bi-shield-lock me-1"></i> Records are securely stored in MySQL Master Database with automatic dataset separation.
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

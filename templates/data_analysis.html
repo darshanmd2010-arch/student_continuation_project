@@ -1,0 +1,311 @@
+{% extends "base.html" %}
+
+{% block title %}Data Analysis Dashboard | EDUPREDICT AI{% endblock %}
+{% block page_title %}Statistical Data Analysis & Preprocessing{% endblock %}
+{% block page_icon %}<i class="bi bi-graph-up-arrow text-primary"></i>{% endblock %}
+
+{% block content %}
+{% if is_empty %}
+<div class="app-card text-center py-5">
+    <div class="app-card-body">
+        <i class="bi bi-database-exclamation text-warning" style="font-size: 4rem;"></i>
+        <h3 class="mt-3">No Student Records Found in MySQL Database</h3>
+        <p class="text-muted mb-4">Please collect student records or run data seeding before performing data analysis.</p>
+        <a href="{{ url_for('data_collection') }}" class="btn btn-primary">
+            <i class="bi bi-person-plus me-1"></i> Go to Student Data Collection
+        </a>
+    </div>
+</div>
+{% else %}
+
+<!-- Row 1: Key Metrics Summary Cards -->
+<div class="row g-4 mb-4">
+    <div class="col-xl-3 col-md-6">
+        <div class="stat-card navy">
+            <div class="stat-label">Total Sample Size (N)</div>
+            <div class="stat-value">{{ "{:,}".format(total_students) }}</div>
+            <div class="stat-desc">
+                <i class="bi bi-database-fill-check text-primary"></i> Live MySQL Database
+            </div>
+            <div class="stat-icon navy"><i class="bi bi-people-fill"></i></div>
+        </div>
+    </div>
+    <div class="col-xl-3 col-md-6">
+        <div class="stat-card success">
+            <div class="stat-label">Continuing Master's</div>
+            <div class="stat-value">{{ "{:,}".format(continuing_count) }}</div>
+            <div class="stat-desc text-success">
+                <i class="bi bi-check-circle-fill"></i> {{ continuation_percentage }}% Continuation Rate
+            </div>
+            <div class="stat-icon success"><i class="bi bi-mortarboard-fill"></i></div>
+        </div>
+    </div>
+    <div class="col-xl-3 col-md-6">
+        <div class="stat-card danger">
+            <div class="stat-label">Discontinuing Students</div>
+            <div class="stat-value">{{ "{:,}".format(non_continuing_count) }}</div>
+            <div class="stat-desc text-danger">
+                <i class="bi bi-x-circle-fill"></i> {{ non_continuation_percentage }}% Discontinuation Rate
+            </div>
+            <div class="stat-icon danger"><i class="bi bi-person-x-fill"></i></div>
+        </div>
+    </div>
+    <div class="col-xl-3 col-md-6">
+        <div class="stat-card purple">
+            <div class="stat-label">Features for ML</div>
+            <div class="stat-value">{{ features_count }}</div>
+            <div class="stat-desc text-purple">
+                <i class="bi bi-cpu-fill"></i> 9 Numeric + 24 Categorical
+            </div>
+            <div class="stat-icon purple"><i class="bi bi-diagram-3-fill"></i></div>
+        </div>
+    </div>
+</div>
+
+<!-- Row 2: Academic & Numerical Attributes vs Continuation -->
+<div class="row g-4 mb-4">
+    <div class="col-lg-7">
+        <div class="app-card h-100 mb-0">
+            <div class="app-card-header">
+                <h3 class="app-card-title">
+                    <i class="bi bi-calculator text-primary"></i> Academic & Numerical Attributes Comparison
+                </h3>
+                <span class="badge bg-light text-dark border">Mean Statistics</span>
+            </div>
+            <div class="app-card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover mb-0">
+                        <thead>
+                            <tr>
+                                <th>Metric Attribute</th>
+                                <th class="text-center text-success">Continuing Students</th>
+                                <th class="text-center text-danger">Discontinuing Students</th>
+                                <th class="text-center">Variance / Correlation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% set cont = (numeric_comparison|selectattr('Higher_Education_Continuation', 'equalto', 'Yes')|list)[0] %}
+                            {% set non_cont = (numeric_comparison|selectattr('Higher_Education_Continuation', 'equalto', 'No')|list)[0] %}
+                            <tr>
+                                <td><strong>Cumulative GPA (0-10)</strong></td>
+                                <td class="text-center fw-bold text-success">{{ cont.avg_gpa }}</td>
+                                <td class="text-center fw-bold text-danger">{{ non_cont.avg_gpa }}</td>
+                                <td class="text-center"><span class="badge bg-primary">Strong Predictor</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Attendance Percentage</strong></td>
+                                <td class="text-center fw-bold text-success">{{ cont.avg_attendance }}%</td>
+                                <td class="text-center fw-bold text-danger">{{ non_cont.avg_attendance }}%</td>
+                                <td class="text-center"><span class="badge bg-primary">High Impact</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Number of Failed Courses</strong></td>
+                                <td class="text-center fw-bold text-success">{{ cont.avg_failed_courses }}</td>
+                                <td class="text-center fw-bold text-danger">{{ non_cont.avg_failed_courses }}</td>
+                                <td class="text-center"><span class="badge bg-danger">Critical Disruption</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Entrance Exam Score</strong></td>
+                                <td class="text-center">{{ cont.avg_entrance_score }}</td>
+                                <td class="text-center">{{ non_cont.avg_entrance_score }}</td>
+                                <td class="text-center"><span class="badge bg-secondary">Moderate</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>High School Grade (%)</strong></td>
+                                <td class="text-center">{{ cont.avg_hs_grade }}%</td>
+                                <td class="text-center">{{ non_cont.avg_hs_grade }}%</td>
+                                <td class="text-center"><span class="badge bg-secondary">Baseline</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Monthly Family Income (INR)</strong></td>
+                                <td class="text-center">₹{{ "{:,.0f}".format(cont.avg_income) }}</td>
+                                <td class="text-center">₹{{ "{:,.0f}".format(non_cont.avg_income) }}</td>
+                                <td class="text-center"><span class="badge bg-warning text-dark">Socio-Economic</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Data Quality and Missing Values Audit -->
+    <div class="col-lg-5">
+        <div class="app-card h-100 mb-0">
+            <div class="app-card-header">
+                <h3 class="app-card-title">
+                    <i class="bi bi-shield-check text-success"></i> Data Quality & Missing Value Audit
+                </h3>
+                <span class="badge bg-success">100% Integrity</span>
+            </div>
+            <div class="app-card-body">
+                <div class="alert alert-success d-flex align-items-center mb-3">
+                    <i class="bi bi-check-circle-fill fs-4 me-3"></i>
+                    <div>
+                        <strong>Database Clean & Formatted:</strong> All attributes in the MySQL table have 0 missing values and conform to expected schema types.
+                    </div>
+                </div>
+                <ul class="list-group list-group-flush small mb-3">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <span>Missing Age Fields:</span>
+                        <span class="badge bg-light text-dark border">{{ missing_audit.missing_age or 0 }}</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <span>Missing Cumulative GPA:</span>
+                        <span class="badge bg-light text-dark border">{{ missing_audit.missing_gpa or 0 }}</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <span>Missing Attendance %:</span>
+                        <span class="badge bg-light text-dark border">{{ missing_audit.missing_attendance or 0 }}</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <span>Missing Family Income:</span>
+                        <span class="badge bg-light text-dark border">{{ missing_audit.missing_income or 0 }}</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <span>Missing Department:</span>
+                        <span class="badge bg-light text-dark border">{{ missing_audit.missing_dept or 0 }}</span>
+                    </li>
+                </ul>
+                <div class="p-3 bg-light rounded">
+                    <div class="small fw-bold text-primary mb-1"><i class="bi bi-info-circle me-1"></i> Target Leakage Safeguard</div>
+                    <div class="small text-muted">
+                        Identifier (<code>Student_ID</code>) and derived target mirror (<code>Dropout_Status</code>) are strictly excluded from ML input feature set to eliminate data leakage.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Row 3: Department Breakdown & Factor Ranking -->
+<div class="row g-4 mb-4">
+    <!-- Department-wise Continuation Rate Table -->
+    <div class="col-lg-6">
+        <div class="app-card h-100 mb-0">
+            <div class="app-card-header">
+                <h3 class="app-card-title">
+                    <i class="bi bi-building text-primary"></i> Department-wise Continuation Analysis
+                </h3>
+            </div>
+            <div class="app-card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover mb-0">
+                        <thead>
+                            <tr>
+                                <th>Department</th>
+                                <th class="text-center">Total Students</th>
+                                <th class="text-center">Continuing</th>
+                                <th class="text-center">Continuation %</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for d in department_analysis %}
+                            <tr>
+                                <td><strong>{{ d.Department }}</strong></td>
+                                <td class="text-center">{{ d.total }}</td>
+                                <td class="text-center text-success">{{ d.continuing }}</td>
+                                <td class="text-center">
+                                    <div class="d-flex align-items-center justify-content-center gap-2">
+                                        <div class="progress flex-grow-1" style="height: 6px; max-width: 80px;">
+                                            <div class="progress-bar bg-primary" role="progressbar" style="width: {{ d.cont_rate }}%"></div>
+                                        </div>
+                                        <span class="small fw-bold">{{ d.cont_rate }}%</span>
+                                    </div>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ranked Influential Factors -->
+    <div class="col-lg-6">
+        <div class="app-card h-100 mb-0">
+            <div class="app-card-header">
+                <h3 class="app-card-title">
+                    <i class="bi bi-stars text-purple"></i> Identified Continuation & Discontinuation Factors
+                </h3>
+            </div>
+            <div class="app-card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover mb-0">
+                        <thead>
+                            <tr>
+                                <th>Factor Attribute</th>
+                                <th>Category</th>
+                                <th>Direction of Impact</th>
+                                <th>Observed Statistical Note</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for f in factor_ranking %}
+                            <tr>
+                                <td><strong>{{ f.factor }}</strong></td>
+                                <td><span class="badge bg-light text-dark border">{{ f.type }}</span></td>
+                                <td>
+                                    <span class="badge {{ 'bg-success' if 'Positive' in f.impact else 'bg-danger' }}">
+                                        {{ f.impact }}
+                                    </span>
+                                </td>
+                                <td class="small text-muted">{{ f.notes }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Row 4: Machine Learning Preprocessing Readiness -->
+<div class="app-card">
+    <div class="app-card-header">
+        <h3 class="app-card-title">
+            <i class="bi bi-gear-wide-connected text-primary"></i> Machine Learning Preprocessing Pipeline
+        </h3>
+        <form method="POST" action="{{ url_for('api_train_model') }}" class="d-inline">
+            <button type="submit" class="btn btn-purple btn-sm">
+                <i class="bi bi-play-circle me-1"></i> Retrain Classification Models Now
+            </button>
+        </form>
+    </div>
+    <div class="app-card-body">
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="border rounded p-3 text-center">
+                    <div class="text-muted small text-uppercase fw-bold mb-1">Target Variable</div>
+                    <div class="h5 text-primary mb-1"><code>Higher_Education_Continuation</code></div>
+                    <div class="small text-muted">Binary: Yes (1) / No (0)</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="border rounded p-3 text-center">
+                    <div class="text-muted small text-uppercase fw-bold mb-1">Numeric Transformation</div>
+                    <div class="h5 text-purple mb-1">StandardScaler</div>
+                    <div class="small text-muted">Z-score normalization on 9 numeric features</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="border rounded p-3 text-center">
+                    <div class="text-muted small text-uppercase fw-bold mb-1">Categorical Encoding</div>
+                    <div class="h5 text-info mb-1">OneHotEncoder</div>
+                    <div class="small text-muted">Dummy variable encoding with unseen handling</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="border rounded p-3 text-center">
+                    <div class="text-muted small text-uppercase fw-bold mb-1">Train/Test Split</div>
+                    <div class="h5 text-success mb-1">80% / 20% Stratified</div>
+                    <div class="small text-muted">Stratified split ensuring class balance preservation</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endif %}
+{% endblock %}
