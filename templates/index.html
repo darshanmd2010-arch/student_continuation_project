@@ -8,9 +8,6 @@
     <div class="container-fluid px-lg-5">
         <div class="row align-items-center">
             <div class="col-lg-7">
-                <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fw-bold mb-3">
-                    <i class="bi bi-stars me-1"></i> MCA Final Year Project 2026
-                </span>
                 <h1 class="hero-title">AI-Based Higher Education Continuation Prediction & Student Counselling System</h1>
                 <p class="hero-subtitle">
                     An intelligent academic decision-support platform designed to survey student educational aspirations,
@@ -53,7 +50,7 @@
                         </div>
                         <div class="col-6">
                             <div class="p-3 bg-light rounded-3 text-center border">
-                                <span class="text-muted small text-uppercase fw-bold">Discontinuing</span>
+                                <span class="text-muted small text-uppercase fw-bold">Not Continuing</span>
                                 <h3 class="fw-bold text-danger mb-0 mt-1">{{ summary.students_not_continuing }}</h3>
                                 <small class="text-danger fw-bold">({{ summary.pct_not_continuing }}%)</small>
                             </div>
@@ -104,7 +101,7 @@
                     <div class="text-warning fs-1 mb-3"><i class="bi bi-cpu-fill"></i></div>
                     <h5 class="fw-bold">3. Machine Learning Prediction</h5>
                     <p class="text-muted small">
-                        Trains Random Forest, Decision Tree, and Logistic Regression on 27 historical educational attributes to classify Graduate, Dropout, and Enrolled outcomes with model persistence.
+                        Trains Random Forest, Decision Tree, and Logistic Regression on Indian student academic, financial, and family attributes to predict Continue, Not Continuing, and Undecided outcomes.
                     </p>
                 </div>
             </div>
@@ -181,7 +178,7 @@
                     <span class="fw-bold text-primary fs-3">5</span>
                 </div>
                 <h6 class="fw-bold mb-1">ML Prediction</h6>
-                <p class="text-muted small">Predicts Graduate, Dropout, or Enrolled for academic inputs.</p>
+                <p class="text-muted small">Predicts Continue, Not Continuing, or Undecided outcomes.</p>
             </div>
             <div class="col-lg-2 col-md-4 col-sm-6 text-center">
                 <div class="bg-white rounded-circle shadow-sm mx-auto d-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">

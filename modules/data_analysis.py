@@ -264,9 +264,9 @@ def get_chart_data():
     preds = analysis['ml_preds']
     if not preds:
         preds = [
-            {'predicted_outcome': 'Graduate', 'count': 0},
-            {'predicted_outcome': 'Dropout', 'count': 0},
-            {'predicted_outcome': 'Enrolled', 'count': 0}
+            {'predicted_outcome': 'Continue', 'count': 0},
+            {'predicted_outcome': 'Not Continuing', 'count': 0},
+            {'predicted_outcome': 'Undecided', 'count': 0}
         ]
     chart9 = {
         'labels': [p['predicted_outcome'] for p in preds],

@@ -145,38 +145,60 @@ function initDynamicStudentForm() {
 }
 
 /**
- * Loads interactive presets into the ML Prediction form.
+ * Loads interactive presets or registered MySQL student attributes into the ML Prediction form.
  */
 function initPredictionPresets() {
     const presetSelect = document.getElementById('presetSelector');
-    if (!presetSelect) return;
+    const studentSelect = document.getElementById('studentSelector');
+    const form = document.getElementById('predictionForm');
+    if (!form) return;
 
-    presetSelect.addEventListener('change', function () {
-        const key = this.value;
-        if (!key) return;
+    function applyPredictionData(payload, studentIdVal = '') {
+        if (!payload || !payload.data) return;
+        const data = payload.data;
 
-        fetch(`/prediction/api/preset/${key}`)
-            .then(res => res.json())
-            .then(preset => {
-                if (!preset || !preset.data) return;
-                const data = preset.data;
-                const form = document.getElementById('predictionForm');
-                if (!form) return;
+        for (const [field, val] of Object.entries(data)) {
+            const input = form.querySelector(`[name="${field}"]`);
+            if (input) {
+                input.value = val;
+            }
+        }
 
-                for (const [field, val] of Object.entries(data)) {
-                    const input = form.querySelector(`[name="${field}"]`);
-                    if (input) {
-                        input.value = val;
-                    }
-                }
+        const refInput = form.querySelector('[name="student_ref"]');
+        if (refInput && payload.name) {
+            refInput.value = payload.name;
+        }
+        const hiddenId = document.getElementById('selectedStudentIdInput');
+        if (hiddenId) {
+            hiddenId.value = studentIdVal;
+        }
+    }
 
-                const refInput = form.querySelector('[name="student_ref"]');
-                if (refInput && preset.name) {
-                    refInput.value = preset.name;
-                }
-            })
-            .catch(err => console.error('Failed to load preset:', err));
-    });
+    if (presetSelect) {
+        presetSelect.addEventListener('change', function () {
+            const key = this.value;
+            if (!key) return;
+            if (studentSelect) studentSelect.value = '';
+
+            fetch(`/prediction/api/preset/${key}`)
+                .then(res => res.json())
+                .then(preset => applyPredictionData(preset, ''))
+                .catch(err => console.error('Failed to load preset:', err));
+        });
+    }
+
+    if (studentSelect) {
+        studentSelect.addEventListener('change', function () {
+            const studentId = this.value;
+            if (!studentId) return;
+            if (presetSelect) presetSelect.value = '';
+
+            fetch(`/prediction/api/student/${encodeURIComponent(studentId)}`)
+                .then(res => res.json())
+                .then(studentPayload => applyPredictionData(studentPayload, studentId))
+                .catch(err => console.error('Failed to load registered student:', err));
+        });
+    }
 }
 
 /**

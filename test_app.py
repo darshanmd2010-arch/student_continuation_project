@@ -133,43 +133,26 @@ class HigherEducationSystemTestSuite(unittest.TestCase):
         self.assertTrue(Config.NOT_SURE_STUDENTS_CSV.exists())
 
     def test_05_machine_learning_prediction(self):
-        """Test ML prediction on the 27 historical attributes."""
-        sample_input = {
-            "Marital status": 1,
-            "Application mode": 1,
-            "Application order": 1,
-            "Course": 9500,
-            "Daytime/evening attendance": 1,
-            "Previous qualification": 1,
-            "Nationality": 1,
-            "Mother's qualification": 1,
-            "Father's qualification": 1,
-            "Mother's occupation": 3,
-            "Father's occupation": 3,
-            "Displaced": 1,
-            "Educational special needs": 0,
-            "Debtor": 0,
-            "Tuition fees up to date": 1,
-            "Gender": 0,
-            "Scholarship holder": 1,
-            "Age at enrollment": 19,
-            "International": 0,
-            "Curricular units credited": 0,
-            "Curricular units enrolled": 12,
-            "Curricular units evaluations": 14,
-            "Curricular units approved": 12,
-            "Curricular units grade": 15.8,
-            "Unemployment rate": 10.8,
-            "Inflation rate": 1.4,
-            "GDP": 1.74
+        """Test ML prediction across Continue, Not Continuing, and Undecided student profiles."""
+        from routes.prediction import SAMPLE_PRESETS
+
+        expected = {
+            'likely_continue': 'Continue',
+            'at_risk_discontinue': 'Not Continuing',
+            'undecided_borderline': 'Undecided',
         }
-        pred = HistoricalModelPredictor.predict(sample_input, student_ref="Test Eval", log_to_db=False)
-        self.assertIn(pred['predicted_outcome'], ['Graduate', 'Dropout', 'Enrolled'])
-        self.assertIn(pred['risk_level'], ['Low Risk', 'Moderate Risk', 'High Risk'])
-        self.assertGreater(pred['confidence_score'], 0)
-        self.assertIn('Graduate', pred['probabilities'])
-        self.assertIn('Dropout', pred['probabilities'])
-        self.assertIn('Enrolled', pred['probabilities'])
+        for key, expected_outcome in expected.items():
+            pred = HistoricalModelPredictor.predict(
+                SAMPLE_PRESETS[key]['data'],
+                student_ref=f"Test Eval ({key})",
+                log_to_db=False
+            )
+            self.assertEqual(pred['predicted_outcome'], expected_outcome)
+            self.assertIn(pred['risk_level'], ['Low Risk', 'Moderate Risk', 'High Risk'])
+            self.assertGreater(pred['confidence_score'], 0)
+            self.assertIn('Continue', pred['probabilities'])
+            self.assertIn('Not Continuing', pred['probabilities'])
+            self.assertIn('Undecided', pred['probabilities'])
 
     def test_06_counselling_engine(self):
         """Test AI counselling generation for financial and academic barriers."""

@@ -1,256 +1,246 @@
 {
-    "best_model": "Random Forest",
+    "best_model": "Logistic Regression",
+    "total_samples": 5000,
     "classes": [
-        "Dropout",
-        "Enrolled",
-        "Graduate"
+        "Continue",
+        "Not Continuing",
+        "Undecided"
     ],
     "feature_columns": [
-        "Marital status",
-        "Application mode",
-        "Application order",
-        "Course",
-        "Daytime/evening attendance",
-        "Previous qualification",
-        "Nationality",
-        "Mother's qualification",
-        "Father's qualification",
-        "Mother's occupation",
-        "Father's occupation",
-        "Displaced",
-        "Educational special needs",
-        "Debtor",
-        "Tuition fees up to date",
+        "Age",
+        "Cumulative_GPA",
+        "Attendance_Percentage",
+        "Backlogs_Count",
+        "Family_Income_LPA",
+        "Entrance_Exam_Readiness",
         "Gender",
-        "Scholarship holder",
-        "Age at enrollment",
-        "International",
-        "Curricular units credited",
-        "Curricular units enrolled",
-        "Curricular units evaluations",
-        "Curricular units approved",
-        "Curricular units grade",
-        "Unemployment rate",
-        "Inflation rate",
-        "GDP"
+        "Current_Qualification",
+        "College_Type",
+        "Scholarship_Eligible",
+        "Financial_Difficulty",
+        "Need_To_Work_For_Family",
+        "Family_Support",
+        "Career_Clarity",
+        "Mentoring_Received",
+        "Preferred_Study_Mode"
     ],
     "top_features": [
         {
-            "feature": "Curricular units approved",
-            "importance": 0.2409
+            "feature": "Financial_Difficulty",
+            "importance": 0.1677
         },
         {
-            "feature": "Curricular units grade",
-            "importance": 0.1583
+            "feature": "Family_Support",
+            "importance": 0.1453
         },
         {
-            "feature": "Tuition fees up to date",
-            "importance": 0.069
+            "feature": "Career_Clarity",
+            "importance": 0.1286
         },
         {
-            "feature": "Curricular units evaluations",
-            "importance": 0.0669
+            "feature": "Need_To_Work_For_Family",
+            "importance": 0.1054
         },
         {
-            "feature": "Age at enrollment",
-            "importance": 0.0518
+            "feature": "Cumulative_GPA",
+            "importance": 0.0728
         },
         {
-            "feature": "Course",
-            "importance": 0.047
+            "feature": "Mentoring_Received",
+            "importance": 0.0577
         },
         {
-            "feature": "Curricular units enrolled",
-            "importance": 0.0392
+            "feature": "Scholarship_Eligible",
+            "importance": 0.0538
         },
         {
-            "feature": "Father's occupation",
-            "importance": 0.0338
+            "feature": "Backlogs_Count",
+            "importance": 0.0535
         },
         {
-            "feature": "Mother's occupation",
-            "importance": 0.0318
+            "feature": "Entrance_Exam_Readiness",
+            "importance": 0.0498
         },
         {
-            "feature": "Application mode",
-            "importance": 0.0289
+            "feature": "College_Type",
+            "importance": 0.0441
         }
     ],
     "models_comparison": {
         "Random Forest": {
-            "accuracy": 0.7819,
-            "precision_weighted": 0.7712,
-            "recall_weighted": 0.7819,
-            "f1_weighted": 0.7665,
-            "precision_macro": 0.7485,
-            "recall_macro": 0.6918,
-            "f1_macro": 0.7058,
+            "accuracy": 0.942,
+            "precision_weighted": 0.9466,
+            "recall_weighted": 0.942,
+            "f1_weighted": 0.9438,
+            "precision_macro": 0.8689,
+            "recall_macro": 0.8966,
+            "f1_macro": 0.8812,
             "confusion_matrix": [
                 [
-                    213,
-                    24,
-                    47
+                    554,
+                    3,
+                    14
                 ],
                 [
-                    37,
-                    60,
-                    62
+                    2,
+                    319,
+                    20
                 ],
                 [
+                    5,
                     14,
-                    9,
-                    419
+                    69
                 ]
             ],
             "classification_report": {
-                "Dropout": {
-                    "precision": 0.8068181818181818,
-                    "recall": 0.75,
-                    "f1-score": 0.7773722627737226,
-                    "support": 284.0
+                "Continue": {
+                    "precision": 0.9875222816399287,
+                    "recall": 0.9702276707530648,
+                    "f1-score": 0.9787985865724381,
+                    "support": 571.0
                 },
-                "Enrolled": {
-                    "precision": 0.6451612903225806,
-                    "recall": 0.37735849056603776,
-                    "f1-score": 0.47619047619047616,
-                    "support": 159.0
+                "Not Continuing": {
+                    "precision": 0.9494047619047619,
+                    "recall": 0.9354838709677419,
+                    "f1-score": 0.9423929098966026,
+                    "support": 341.0
                 },
-                "Graduate": {
-                    "precision": 0.7935606060606061,
-                    "recall": 0.9479638009049773,
-                    "f1-score": 0.8639175257731959,
-                    "support": 442.0
+                "Undecided": {
+                    "precision": 0.6699029126213593,
+                    "recall": 0.7840909090909091,
+                    "f1-score": 0.7225130890052356,
+                    "support": 88.0
                 },
-                "accuracy": 0.7819209039548023,
+                "accuracy": 0.942,
                 "macro avg": {
-                    "precision": 0.7485133594004562,
-                    "recall": 0.6917740971570051,
-                    "f1-score": 0.7058267549124649,
-                    "support": 885.0
+                    "precision": 0.8689433187220166,
+                    "recall": 0.8966008169372386,
+                    "f1-score": 0.8812348618247589,
+                    "support": 1000.0
                 },
                 "weighted avg": {
-                    "precision": 0.7711534425722506,
-                    "recall": 0.7819209039548023,
-                    "f1-score": 0.7664853725805373,
-                    "support": 885.0
+                    "precision": 0.9465737029366027,
+                    "recall": 0.942,
+                    "f1-score": 0.9438311270400644,
+                    "support": 1000.0
                 }
             }
         },
         "Decision Tree": {
-            "accuracy": 0.7571,
-            "precision_weighted": 0.7414,
-            "recall_weighted": 0.7571,
-            "f1_weighted": 0.7379,
-            "precision_macro": 0.7059,
-            "recall_macro": 0.6558,
-            "f1_macro": 0.6665,
+            "accuracy": 0.89,
+            "precision_weighted": 0.9177,
+            "recall_weighted": 0.89,
+            "f1_weighted": 0.8996,
+            "precision_macro": 0.794,
+            "recall_macro": 0.852,
+            "f1_macro": 0.8098,
             "confusion_matrix": [
                 [
-                    202,
-                    32,
-                    50
+                    531,
+                    8,
+                    32
                 ],
                 [
-                    33,
-                    49,
-                    77
+                    5,
+                    291,
+                    45
                 ],
                 [
-                    12,
+                    9,
                     11,
-                    419
+                    68
                 ]
             ],
             "classification_report": {
-                "Dropout": {
-                    "precision": 0.8178137651821862,
-                    "recall": 0.7112676056338029,
-                    "f1-score": 0.7608286252354048,
-                    "support": 284.0
+                "Continue": {
+                    "precision": 0.9743119266055046,
+                    "recall": 0.9299474605954466,
+                    "f1-score": 0.9516129032258065,
+                    "support": 571.0
                 },
-                "Enrolled": {
-                    "precision": 0.532608695652174,
-                    "recall": 0.3081761006289308,
-                    "f1-score": 0.3904382470119522,
-                    "support": 159.0
+                "Not Continuing": {
+                    "precision": 0.9387096774193548,
+                    "recall": 0.8533724340175953,
+                    "f1-score": 0.8940092165898618,
+                    "support": 341.0
                 },
-                "Graduate": {
-                    "precision": 0.7673992673992674,
-                    "recall": 0.9479638009049773,
-                    "f1-score": 0.8481781376518218,
-                    "support": 442.0
+                "Undecided": {
+                    "precision": 0.4689655172413793,
+                    "recall": 0.7727272727272727,
+                    "f1-score": 0.5836909871244635,
+                    "support": 88.0
                 },
-                "accuracy": 0.7570621468926554,
+                "accuracy": 0.89,
                 "macro avg": {
-                    "precision": 0.7059405760778757,
-                    "recall": 0.655802502389237,
-                    "f1-score": 0.666481669966393,
-                    "support": 885.0
+                    "precision": 0.7939957070887463,
+                    "recall": 0.8520157224467715,
+                    "f1-score": 0.8097710356467106,
+                    "support": 1000.0
                 },
                 "weighted avg": {
-                    "precision": 0.7413947662270199,
-                    "recall": 0.7570621468926554,
-                    "f1-score": 0.7379093194167917,
-                    "support": 885.0
+                    "precision": 0.9177010756089845,
+                    "recall": 0.89,
+                    "f1-score": 0.8995929174660312,
+                    "support": 1000.0
                 }
             }
         },
         "Logistic Regression": {
-            "accuracy": 0.713,
-            "precision_weighted": 0.6747,
-            "recall_weighted": 0.713,
-            "f1_weighted": 0.6815,
-            "precision_macro": 0.6187,
-            "recall_macro": 0.5954,
-            "f1_macro": 0.5891,
+            "accuracy": 0.943,
+            "precision_weighted": 0.959,
+            "recall_weighted": 0.943,
+            "f1_weighted": 0.9478,
+            "precision_macro": 0.8659,
+            "recall_macro": 0.9337,
+            "f1_macro": 0.8895,
             "confusion_matrix": [
                 [
-                    205,
-                    24,
-                    55
+                    548,
+                    0,
+                    23
                 ],
                 [
-                    50,
-                    25,
-                    84
+                    0,
+                    314,
+                    27
                 ],
                 [
-                    24,
-                    17,
-                    401
+                    1,
+                    6,
+                    81
                 ]
             ],
             "classification_report": {
-                "Dropout": {
-                    "precision": 0.7347670250896058,
-                    "recall": 0.721830985915493,
-                    "f1-score": 0.7282415630550622,
-                    "support": 284.0
+                "Continue": {
+                    "precision": 0.9981785063752276,
+                    "recall": 0.9597197898423818,
+                    "f1-score": 0.9785714285714285,
+                    "support": 571.0
                 },
-                "Enrolled": {
-                    "precision": 0.3787878787878788,
-                    "recall": 0.15723270440251572,
-                    "f1-score": 0.2222222222222222,
-                    "support": 159.0
+                "Not Continuing": {
+                    "precision": 0.98125,
+                    "recall": 0.9208211143695014,
+                    "f1-score": 0.9500756429652042,
+                    "support": 341.0
                 },
-                "Graduate": {
-                    "precision": 0.7425925925925926,
-                    "recall": 0.9072398190045249,
-                    "f1-score": 0.8167006109979633,
-                    "support": 442.0
+                "Undecided": {
+                    "precision": 0.6183206106870229,
+                    "recall": 0.9204545454545454,
+                    "f1-score": 0.7397260273972602,
+                    "support": 88.0
                 },
-                "accuracy": 0.7129943502824859,
+                "accuracy": 0.943,
                 "macro avg": {
-                    "precision": 0.6187158321566923,
-                    "recall": 0.5954345031075112,
-                    "f1-score": 0.5890547987584159,
-                    "support": 885.0
+                    "precision": 0.8659163723540835,
+                    "recall": 0.9336651498888097,
+                    "f1-score": 0.889457699644631,
+                    "support": 1000.0
                 },
                 "weighted avg": {
-                    "precision": 0.6747198121792618,
-                    "recall": 0.7129943502824859,
-                    "f1-score": 0.6815091607933004,
-                    "support": 885.0
+                    "precision": 0.9589783908807129,
+                    "recall": 0.943,
+                    "f1-score": 0.9478359703763792,
+                    "support": 1000.0
                 }
             }
         }

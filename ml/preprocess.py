@@ -1,73 +1,50 @@
 import pandas as pd
 import numpy as np
-from sklearn.preprocessing import StandardScaler
+from sklearn.preprocessing import StandardScaler, OneHotEncoder
 from sklearn.compose import ColumnTransformer
 
-# Exact 27 input features defined in project specifications
-FEATURE_COLUMNS = [
-    'Marital status',
-    'Application mode',
-    'Application order',
-    'Course',
-    'Daytime/evening attendance',
-    'Previous qualification',
-    'Nationality',
-    "Mother's qualification",
-    "Father's qualification",
-    "Mother's occupation",
-    "Father's occupation",
-    'Displaced',
-    'Educational special needs',
-    'Debtor',
-    'Tuition fees up to date',
-    'Gender',
-    'Scholarship holder',
-    'Age at enrollment',
-    'International',
-    'Curricular units credited',
-    'Curricular units enrolled',
-    'Curricular units evaluations',
-    'Curricular units approved',
-    'Curricular units grade',
-    'Unemployment rate',
-    'Inflation rate',
-    'GDP'
-]
-
-TARGET_COLUMN = 'Target'
-
-# Continuous and scaled numerical attributes
+# 16 Indian Higher Education Continuation Attributes
 NUMERIC_FEATURES = [
-    'Age at enrollment',
-    'Curricular units credited',
-    'Curricular units enrolled',
-    'Curricular units evaluations',
-    'Curricular units approved',
-    'Curricular units grade',
-    'Unemployment rate',
-    'Inflation rate',
-    'GDP'
+    'Age',
+    'Cumulative_GPA',
+    'Attendance_Percentage',
+    'Backlogs_Count',
+    'Family_Income_LPA',
+    'Entrance_Exam_Readiness'
 ]
 
-# Categorical and indicator attributes (standard integer encoded in UCI dataset)
 CATEGORICAL_FEATURES = [
-    col for col in FEATURE_COLUMNS if col not in NUMERIC_FEATURES
+    'Gender',
+    'Current_Qualification',
+    'College_Type',
+    'Scholarship_Eligible',
+    'Financial_Difficulty',
+    'Need_To_Work_For_Family',
+    'Family_Support',
+    'Career_Clarity',
+    'Mentoring_Received',
+    'Preferred_Study_Mode'
 ]
+
+FEATURE_COLUMNS = NUMERIC_FEATURES + CATEGORICAL_FEATURES
+TARGET_COLUMN = 'Higher_Education_Decision'
+
 
 def build_preprocessor():
     """
     Constructs a ColumnTransformer that scales continuous attributes
-    and passes through structured categorical attributes.
+    and one-hot encodes structured categorical attributes.
     """
     preprocessor = ColumnTransformer(
         transformers=[
             ('num', StandardScaler(), NUMERIC_FEATURES),
-            ('cat', 'passthrough', CATEGORICAL_FEATURES)
+            ('cat', OneHotEncoder(handle_unknown='ignore', sparse_output=False), CATEGORICAL_FEATURES)
         ],
         remainder='drop'
     )
     return preprocessor
 
+
 def get_feature_names():
-    """Return ordered feature list."""
+    """Return ordered raw feature list."""
     return FEATURE_COLUMNS

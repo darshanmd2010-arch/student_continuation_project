@@ -1,20 +1,20 @@
 {% extends "base.html" %}
 
-{% block title %}Machine Learning Outcome Prediction{% endblock %}
+{% block title %}Higher Education Continuation ML Prediction{% endblock %}
 
 {% block content %}
 <div class="container-fluid px-lg-4 py-4">
     <!-- Header -->
     <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-2 border-bottom">
         <div>
-            <h3 class="fw-bold text-dark mb-0">Historical Educational Outcome Prediction Engine</h3>
+            <h3 class="fw-bold text-dark mb-0">Higher Education Continuation Prediction Engine</h3>
             <p class="text-muted small mb-0">
-                Trained Classification Pipeline (Random Forest / Decision Tree / Logistic Regression) on 27 Institutional Attributes
+                Trained Classification Pipeline (Random Forest / Decision Tree / Logistic Regression) on 16 Indian Student Attributes
             </p>
         </div>
         <div>
             <span class="badge bg-primary px-3 py-2 fs-6">
-                <i class="bi bi-cpu-fill me-1"></i> Active Model: {{ metrics.best_model or 'Random Forest' }}
+                <i class="bi bi-cpu-fill me-1"></i> Active Model: {{ metrics.best_model or 'Logistic Regression' }}
             </span>
         </div>
     </div>
@@ -25,7 +25,7 @@
             <h5 class="fw-bold text-primary mb-0">
                 <i class="bi bi-clipboard2-data me-2"></i> ML Model Evaluation & Performance Benchmark
             </h5>
-            <small class="text-muted">Stratified 80/20 Split on 4,424 Historical Records</small>
+            <small class="text-muted">Stratified 80/20 Split on {{ metrics.total_samples or 5000 }} Student Continuation Records</small>
         </div>
 
         <div class="row g-3">
@@ -86,14 +86,14 @@
                 <span class="text-muted small text-uppercase fw-bold">Evaluation Target:</span>
                 <h4 class="fw-bold mb-0 text-dark">{{ prediction_result.student_ref }}</h4>
             </div>
-            <div class="d-flex gap-2 align-items-center">
+            <div class="d-flex flex-wrap gap-2 align-items-center mt-2 mt-md-0">
                 <span class="fs-5 fw-bold text-muted me-2">Predicted Outcome:</span>
-                {% if prediction_result.predicted_outcome == 'Graduate' %}
-                <span class="badge bg-success px-4 py-2 fs-5"><i class="bi bi-check-circle-fill me-2"></i> Graduate</span>
-                {% elif prediction_result.predicted_outcome == 'Dropout' %}
-                <span class="badge bg-danger px-4 py-2 fs-5"><i class="bi bi-x-octagon-fill me-2"></i> Dropout</span>
+                {% if prediction_result.predicted_outcome == 'Continue' %}
+                <span class="badge bg-success px-4 py-2 fs-5"><i class="bi bi-check-circle-fill me-2"></i> Continue</span>
+                {% elif prediction_result.predicted_outcome == 'Not Continuing' %}
+                <span class="badge bg-danger px-4 py-2 fs-5"><i class="bi bi-x-octagon-fill me-2"></i> Not Continuing</span>
                 {% else %}
-                <span class="badge bg-warning text-dark px-4 py-2 fs-5"><i class="bi bi-hourglass-split me-2"></i> Enrolled</span>
+                <span class="badge bg-warning text-dark px-4 py-2 fs-5"><i class="bi bi-hourglass-split me-2"></i> Undecided</span>
                 {% endif %}
                 <span class="badge bg-{{ prediction_result.risk_badge }} px-3 py-2 fs-6">
                     Risk Category: {{ prediction_result.risk_level }}
@@ -106,28 +106,28 @@
         <div class="row g-3 mb-4">
             <div class="col-md-4">
                 <div class="p-3 bg-light rounded border text-center">
-                    <span class="text-muted small fw-bold">Probability of Graduation</span>
-                    <h3 class="fw-bold text-success mb-1">{{ prediction_result.prob_graduate }}%</h3>
+                    <span class="text-muted small fw-bold">Probability of Continuing</span>
+                    <h3 class="fw-bold text-success mb-1">{{ prediction_result.prob_continue }}%</h3>
                     <div class="progress" style="height: 8px;">
-                        <div class="progress-bar bg-success" style="width: {{ prediction_result.prob_graduate }}%"></div>
+                        <div class="progress-bar bg-success" style="width: {{ prediction_result.prob_continue }}%"></div>
                     </div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="p-3 bg-light rounded border text-center">
-                    <span class="text-muted small fw-bold">Probability of Dropout</span>
-                    <h3 class="fw-bold text-danger mb-1">{{ prediction_result.prob_dropout }}%</h3>
+                    <span class="text-muted small fw-bold">Probability of Not Continuing</span>
+                    <h3 class="fw-bold text-danger mb-1">{{ prediction_result.prob_not_continuing }}%</h3>
                     <div class="progress" style="height: 8px;">
-                        <div class="progress-bar bg-danger" style="width: {{ prediction_result.prob_dropout }}%"></div>
+                        <div class="progress-bar bg-danger" style="width: {{ prediction_result.prob_not_continuing }}%"></div>
                     </div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="p-3 bg-light rounded border text-center">
-                    <span class="text-muted small fw-bold">Probability of Retaining / Enrolled</span>
-                    <h3 class="fw-bold text-warning mb-1">{{ prediction_result.prob_enrolled }}%</h3>
+                    <span class="text-muted small fw-bold">Probability of Being Undecided</span>
+                    <h3 class="fw-bold text-warning mb-1">{{ prediction_result.prob_undecided }}%</h3>
                     <div class="progress" style="height: 8px;">
-                        <div class="progress-bar bg-warning" style="width: {{ prediction_result.prob_enrolled }}%"></div>
+                        <div class="progress-bar bg-warning" style="width: {{ prediction_result.prob_undecided }}%"></div>
                     </div>
                 </div>
             </div>
@@ -143,13 +143,13 @@
                         <strong class="small text-dark">{{ factor.factor }}</strong>
                         <span class="badge bg-secondary-subtle text-secondary small ms-1">{{ factor.category }}</span>
                     </div>
-                    <span class="small fw-bold text-primary">{{ factor.impact }}</span>
+                    <span class="small fw-bold text-primary text-end ms-2">{{ factor.impact }}</span>
                 </div>
             </div>
             {% endfor %}
         </div>
 
-        <!-- Academic Disclaimer Required in Specification -->
+        <!-- Academic Disclaimer -->
         <div class="alert alert-warning border small mb-0">
             <i class="bi bi-shield-exclamation me-1"></i>
             <strong>Educational Insight Disclaimer:</strong> {{ prediction_result.disclaimer }}
@@ -159,192 +159,175 @@
 
     <!-- Prediction Input Form -->
     <div class="card-custom p-4">
-        <div class="d-flex flex-wrap justify-content-between align-items-center border-bottom pb-3 mb-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-center border-bottom pb-3 mb-4 gap-3">
             <div>
                 <h5 class="fw-bold text-dark mb-0">
-                    <i class="bi bi-sliders text-primary me-2"></i> Student Academic Attribute Input Form
+                    <i class="bi bi-sliders text-primary me-2"></i> Student Continuation Evaluation Form
                 </h5>
-                <small class="text-muted">Enter the 27 historical features or select a preset to evaluate outcome probability</small>
+                <small class="text-muted">Load a registered student from MySQL, pick a sample preset, or enter student attributes manually</small>
             </div>
-            <!-- Preset Selector -->
-            <div class="d-flex align-items-center gap-2 mt-2 mt-md-0">
-                <label class="small fw-bold text-muted mb-0">Quick Load Preset:</label>
-                <select id="presetSelector" class="form-select form-select-sm" style="width: 260px;">
-                    <option value="">-- Choose Sample Preset --</option>
-                    {% for pkey, pval in presets.items() %}
-                    <option value="{{ pkey }}">{{ pval.name }}</option>
-                    {% endfor %}
-                </select>
+            <div class="d-flex flex-wrap align-items-center gap-3">
+                {% if students_list %}
+                <div class="d-flex align-items-center gap-2">
+                    <label class="small fw-bold text-primary mb-0">Registered Student:</label>
+                    <select id="studentSelector" class="form-select form-select-sm" style="width: 260px;">
+                        <option value="">-- Select from Database --</option>
+                        {% for s in students_list %}
+                        <option value="{{ s.student_id }}" {% if s.student_id == selected_student_id %}selected{% endif %}>
+                            {{ s.student_id }} - {{ s.student_name }} ({{ s.higher_education_decision }})
+                        </option>
+                        {% endfor %}
+                    </select>
+                </div>
+                {% endif %}
+                <div class="d-flex align-items-center gap-2">
+                    <label class="small fw-bold text-muted mb-0">Quick Preset:</label>
+                    <select id="presetSelector" class="form-select form-select-sm" style="width: 260px;">
+                        <option value="">-- Choose Sample Preset --</option>
+                        {% for pkey, pval in presets.items() %}
+                        <option value="{{ pkey }}">{{ pval.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
             </div>
         </div>
 
         <form method="POST" action="{{ url_for('prediction.prediction_view') }}" id="predictionForm">
+            <input type="hidden" name="selected_student_id" id="selectedStudentIdInput" value="{{ selected_student_id }}">
+
             <!-- Student Reference -->
             <div class="mb-4">
                 <label class="form-label fw-bold">Student Reference Identifier / Name</label>
-                <input type="text" class="form-control" name="student_ref" value="{{ student_ref }}" placeholder="e.g. Student Evaluation - Batch 2026" required>
+                <input type="text" class="form-control" name="student_ref" value="{{ student_ref }}" placeholder="e.g. STU20260001 - Aarav Sharma" required>
             </div>
 
             <div class="row g-4">
-                <!-- Group 1: Demographic & Personal -->
+                <!-- Group 1: Academic Profile -->
                 <div class="col-lg-6">
                     <div class="p-3 bg-light rounded-3 border h-100">
-                        <h6 class="fw-bold text-primary mb-3"><i class="bi bi-person me-1"></i> Personal & Demographic Factors</h6>
+                        <h6 class="fw-bold text-primary mb-3"><i class="bi bi-mortarboard me-1"></i> Academic Profile & Readiness</h6>
                         <div class="row g-2">
                             <div class="col-md-6">
-                                <label class="form-label small fw-bold">Age at Enrollment</label>
-                                <input type="number" class="form-control form-control-sm" name="Age at enrollment" value="{{ input_values['Age at enrollment'] }}" min="15" max="70" required>
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label small fw-bold">Gender</label>
-                                <select class="form-select form-select-sm" name="Gender">
-                                    <option value="1" {% if input_values['Gender'] == 1 %}selected{% endif %}>Male (1)</option>
-                                    <option value="0" {% if input_values['Gender'] == 0 %}selected{% endif %}>Female (0)</option>
+                                <label class="form-label small fw-bold">Current Qualification</label>
+                                <select class="form-select form-select-sm" name="Current_Qualification">
+                                    {% for opt in ['BCA', 'B.Sc (CS/IT)', 'B.Tech', 'B.Com', 'BBA', 'Other'] %}
+                                    <option value="{{ opt }}" {% if input_values['Current_Qualification'] == opt %}selected{% endif %}>{{ opt }}</option>
+                                    {% endfor %}
                                 </select>
                             </div>
                             <div class="col-md-6">
-                                <label class="form-label small fw-bold">Marital Status</label>
-                                <select class="form-select form-select-sm" name="Marital status">
-                                    <option value="1" {% if input_values['Marital status'] == 1 %}selected{% endif %}>Single</option>
-                                    <option value="2" {% if input_values['Marital status'] == 2 %}selected{% endif %}>Married</option>
-                                    <option value="4" {% if input_values['Marital status'] == 4 %}selected{% endif %}>Divorced</option>
+                                <label class="form-label small fw-bold">College Type</label>
+                                <select class="form-select form-select-sm" name="College_Type">
+                                    {% for opt in ['Government', 'Aided', 'Private'] %}
+                                    <option value="{{ opt }}" {% if input_values['College_Type'] == opt %}selected{% endif %}>{{ opt }}</option>
+                                    {% endfor %}
                                 </select>
                             </div>
                             <div class="col-md-6">
-                                <label class="form-label small fw-bold">Displaced (Living away from home)</label>
-                                <select class="form-select form-select-sm" name="Displaced">
-                                    <option value="1" {% if input_values['Displaced'] == 1 %}selected{% endif %}>Yes (1)</option>
-                                    <option value="0" {% if input_values['Displaced'] == 0 %}selected{% endif %}>No (0)</option>
-                                </select>
+                                <label class="form-label small fw-bold text-primary">Cumulative GPA (0 - 10) <span class="text-primary">*</span></label>
+                                <input type="number" step="0.1" min="0" max="10" class="form-control form-control-sm border-primary fw-bold" name="Cumulative_GPA" value="{{ input_values['Cumulative_GPA'] }}" required>
                             </div>
                             <div class="col-md-6">
-                                <label class="form-label small fw-bold">Educational Special Needs</label>
-                                <select class="form-select form-select-sm" name="Educational special needs">
-                                    <option value="0" {% if input_values['Educational special needs'] == 0 %}selected{% endif %}>No (0)</option>
-                                    <option value="1" {% if input_values['Educational special needs'] == 1 %}selected{% endif %}>Yes (1)</option>
-                                </select>
+                                <label class="form-label small fw-bold">Attendance Percentage (%)</label>
+                                <input type="number" step="0.1" min="0" max="100" class="form-control form-control-sm" name="Attendance_Percentage" value="{{ input_values['Attendance_Percentage'] }}" required>
                             </div>
                             <div class="col-md-6">
-                                <label class="form-label small fw-bold">International Student</label>
-                                <select class="form-select form-select-sm" name="International">
-                                    <option value="0" {% if input_values['International'] == 0 %}selected{% endif %}>No (0)</option>
-                                    <option value="1" {% if input_values['International'] == 1 %}selected{% endif %}>Yes (1)</option>
-                                </select>
+                                <label class="form-label small fw-bold">Active Backlogs Count</label>
+                                <input type="number" min="0" max="15" class="form-control form-control-sm" name="Backlogs_Count" value="{{ input_values['Backlogs_Count'] }}" required>
                             </div>
                             <div class="col-md-6">
-                                <label class="form-label small fw-bold">Nationality Code</label>
-                                <input type="number" class="form-control form-control-sm" name="Nationality" value="{{ input_values['Nationality'] }}">
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label small fw-bold">Previous Qualification Code</label>
-                                <input type="number" class="form-control form-control-sm" name="Previous qualification" value="{{ input_values['Previous qualification'] }}">
+                                <label class="form-label small fw-bold">Entrance Exam Readiness (0 - 100)</label>
+                                <input type="number" step="1" min="0" max="100" class="form-control form-control-sm" name="Entrance_Exam_Readiness" value="{{ input_values['Entrance_Exam_Readiness'] }}" required>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Group 2: Socioeconomic & Financial Indicators -->
+                <!-- Group 2: Financial & Socioeconomic Factors -->
                 <div class="col-lg-6">
                     <div class="p-3 bg-light rounded-3 border h-100">
-                        <h6 class="fw-bold text-success mb-3"><i class="bi bi-cash-stack me-1"></i> Socioeconomic & Institutional Support</h6>
+                        <h6 class="fw-bold text-success mb-3"><i class="bi bi-cash-stack me-1"></i> Financial & Socioeconomic Context</h6>
                         <div class="row g-2">
                             <div class="col-md-6">
-                                <label class="form-label small fw-bold text-danger">Tuition Fees Up to Date <span class="text-danger">*</span></label>
-                                <select class="form-select form-select-sm border-danger" name="Tuition fees up to date">
-                                    <option value="1" {% if input_values['Tuition fees up to date'] == 1 %}selected{% endif %}>Yes (Up to date)</option>
-                                    <option value="0" {% if input_values['Tuition fees up to date'] == 0 %}selected{% endif %}>No (Pending fees / Delayed)</option>
+                                <label class="form-label small fw-bold">Annual Family Income (₹ LPA)</label>
+                                <input type="number" step="0.1" min="0.5" max="100" class="form-control form-control-sm" name="Family_Income_LPA" value="{{ input_values['Family_Income_LPA'] }}" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold text-danger">Financial Difficulty Level <span class="text-danger">*</span></label>
+                                <select class="form-select form-select-sm border-danger" name="Financial_Difficulty">
+                                    {% for opt in ['None', 'Moderate', 'Severe'] %}
+                                    <option value="{{ opt }}" {% if input_values['Financial_Difficulty'] == opt %}selected{% endif %}>{{ opt }}</option>
+                                    {% endfor %}
                                 </select>
                             </div>
                             <div class="col-md-6">
-                                <label class="form-label small fw-bold text-danger">Debtor Status <span class="text-danger">*</span></label>
-                                <select class="form-select form-select-sm" name="Debtor">
-                                    <option value="0" {% if input_values['Debtor'] == 0 %}selected{% endif %}>No (0)</option>
-                                    <option value="1" {% if input_values['Debtor'] == 1 %}selected{% endif %}>Yes (Has student debt)</option>
+                                <label class="form-label small fw-bold text-success">Scholarship Eligible <span class="text-success">*</span></label>
+                                <select class="form-select form-select-sm border-success" name="Scholarship_Eligible">
+                                    {% for opt in ['Yes', 'No'] %}
+                                    <option value="{{ opt }}" {% if input_values['Scholarship_Eligible'] == opt %}selected{% endif %}>{{ opt }}</option>
+                                    {% endfor %}
                                 </select>
                             </div>
                             <div class="col-md-6">
-                                <label class="form-label small fw-bold text-success">Scholarship Holder <span class="text-success">*</span></label>
-                                <select class="form-select form-select-sm" name="Scholarship holder">
-                                    <option value="1" {% if input_values['Scholarship holder'] == 1 %}selected{% endif %}>Yes (Scholarship recipient)</option>
-                                    <option value="0" {% if input_values['Scholarship holder'] == 0 %}selected{% endif %}>No</option>
+                                <label class="form-label small fw-bold text-danger">Need to Work for Family <span class="text-danger">*</span></label>
+                                <select class="form-select form-select-sm border-danger" name="Need_To_Work_For_Family">
+                                    {% for opt in ['No', 'Yes'] %}
+                                    <option value="{{ opt }}" {% if input_values['Need_To_Work_For_Family'] == opt %}selected{% endif %}>{{ opt }}</option>
+                                    {% endfor %}
                                 </select>
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label small fw-bold">Daytime / Evening Attendance</label>
-                                <select class="form-select form-select-sm" name="Daytime/evening attendance">
-                                    <option value="1" {% if input_values['Daytime/evening attendance'] == 1 %}selected{% endif %}>Daytime (1)</option>
-                                    <option value="0" {% if input_values['Daytime/evening attendance'] == 0 %}selected{% endif %}>Evening (0)</option>
-                                </select>
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label small fw-bold">Application Mode Code</label>
-                                <input type="number" class="form-control form-control-sm" name="Application mode" value="{{ input_values['Application mode'] }}">
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label small fw-bold">Application Order</label>
-                                <input type="number" class="form-control form-control-sm" name="Application order" value="{{ input_values['Application order'] }}">
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label small fw-bold">Course Code</label>
-                                <input type="number" class="form-control form-control-sm" name="Course" value="{{ input_values['Course'] }}">
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label small fw-bold">Mother's Qualification</label>
-                                <input type="number" class="form-control form-control-sm" name="Mother's qualification" value="{{ norm_inputs['Mothers_qualification'] }}">
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label small fw-bold">Father's Qualification</label>
-                                <input type="number" class="form-control form-control-sm" name="Father's qualification" value="{{ norm_inputs['Fathers_qualification'] }}">
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label small fw-bold">Mother's Occupation</label>
-                                <input type="number" class="form-control form-control-sm" name="Mother's occupation" value="{{ norm_inputs['Mothers_occupation'] }}">
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label small fw-bold">Father's Occupation</label>
-                                <input type="number" class="form-control form-control-sm" name="Father's occupation" value="{{ norm_inputs['Fathers_occupation'] }}">
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Group 3: Curricular Academic Performance -->
+                <!-- Group 3: Personal, Family & Career Support -->
                 <div class="col-lg-12">
                     <div class="p-3 bg-light rounded-3 border">
-                        <h6 class="fw-bold text-dark mb-3"><i class="bi bi-mortarboard me-1"></i> Curricular Academic Performance & Economic Context</h6>
+                        <h6 class="fw-bold text-dark mb-3"><i class="bi bi-people me-1"></i> Personal, Family & Career Support Indicators</h6>
                         <div class="row g-2">
-                            <div class="col-md-3">
-                                <label class="form-label small fw-bold">Curricular Units Credited</label>
-                                <input type="number" class="form-control form-control-sm" name="Curricular units credited" value="{{ input_values['Curricular units credited'] }}">
+                            <div class="col-md-2">
+                                <label class="form-label small fw-bold">Age</label>
+                                <input type="number" min="17" max="55" class="form-control form-control-sm" name="Age" value="{{ input_values['Age'] }}" required>
                             </div>
-                            <div class="col-md-3">
-                                <label class="form-label small fw-bold">Curricular Units Enrolled</label>
-                                <input type="number" class="form-control form-control-sm" name="Curricular units enrolled" value="{{ input_values['Curricular units enrolled'] }}">
+                            <div class="col-md-2">
+                                <label class="form-label small fw-bold">Gender</label>
+                                <select class="form-select form-select-sm" name="Gender">
+                                    {% for opt in ['Male', 'Female', 'Other'] %}
+                                    <option value="{{ opt }}" {% if input_values['Gender'] == opt %}selected{% endif %}>{{ opt }}</option>
+                                    {% endfor %}
+                                </select>
                             </div>
-                            <div class="col-md-3">
-                                <label class="form-label small fw-bold">Curricular Units Evaluations</label>
-                                <input type="number" class="form-control form-control-sm" name="Curricular units evaluations" value="{{ input_values['Curricular units evaluations'] }}">
+                            <div class="col-md-2">
+                                <label class="form-label small fw-bold">Family Support</label>
+                                <select class="form-select form-select-sm" name="Family_Support">
+                                    {% for opt in ['High', 'Medium', 'Low'] %}
+                                    <option value="{{ opt }}" {% if input_values['Family_Support'] == opt %}selected{% endif %}>{{ opt }}</option>
+                                    {% endfor %}
+                                </select>
                             </div>
-                            <div class="col-md-3">
-                                <label class="form-label small fw-bold text-success">Curricular Units Approved <span class="text-success">*</span></label>
-                                <input type="number" class="form-control form-control-sm border-success fw-bold" name="Curricular units approved" value="{{ input_values['Curricular units approved'] }}">
+                            <div class="col-md-2">
+                                <label class="form-label small fw-bold">Career Clarity</label>
+                                <select class="form-select form-select-sm" name="Career_Clarity">
+                                    {% for opt in ['Clear Goal', 'Exploring', 'Uncertain'] %}
+                                    <option value="{{ opt }}" {% if input_values['Career_Clarity'] == opt %}selected{% endif %}>{{ opt }}</option>
+                                    {% endfor %}
+                                </select>
                             </div>
-
-                            <div class="col-md-3">
-                                <label class="form-label small fw-bold text-primary">Curricular Grade (0 - 20) <span class="text-primary">*</span></label>
-                                <input type="number" step="0.1" class="form-control form-control-sm border-primary fw-bold" name="Curricular units grade" value="{{ input_values['Curricular units grade'] }}">
+                            <div class="col-md-2">
+                                <label class="form-label small fw-bold">Mentoring Received</label>
+                                <select class="form-select form-select-sm" name="Mentoring_Received">
+                                    {% for opt in ['Yes', 'No'] %}
+                                    <option value="{{ opt }}" {% if input_values['Mentoring_Received'] == opt %}selected{% endif %}>{{ opt }}</option>
+                                    {% endfor %}
+                                </select>
                             </div>
-                            <div class="col-md-3">
-                                <label class="form-label small fw-bold">Unemployment Rate (%)</label>
-                                <input type="number" step="0.1" class="form-control form-control-sm" name="Unemployment rate" value="{{ input_values['Unemployment rate'] }}">
-                            </div>
-                            <div class="col-md-3">
-                                <label class="form-label small fw-bold">Inflation Rate (%)</label>
-                                <input type="number" step="0.1" class="form-control form-control-sm" name="Inflation rate" value="{{ input_values['Inflation rate'] }}">
-                            </div>
-                            <div class="col-md-3">
-                                <label class="form-label small fw-bold">GDP Growth Rate (%)</label>
-                                <input type="number" step="0.01" class="form-control form-control-sm" name="GDP" value="{{ input_values['GDP'] }}">
+                            <div class="col-md-2">
+                                <label class="form-label small fw-bold">Preferred Study Mode</label>
+                                <select class="form-select form-select-sm" name="Preferred_Study_Mode">
+                                    {% for opt in ['Regular', 'Distance / Online', 'Work-Integrated'] %}
+                                    <option value="{{ opt }}" {% if input_values['Preferred_Study_Mode'] == opt %}selected{% endif %}>{{ opt }}</option>
+                                    {% endfor %}
+                                </select>
                             </div>
                         </div>
                     </div>
@@ -354,7 +337,7 @@
             <!-- Submit Button -->
             <div class="text-center mt-4 pt-2">
                 <button type="submit" class="btn btn-primary btn-lg px-5 fw-bold shadow">
-                    <i class="bi bi-cpu-fill me-2"></i> Compute ML Outcome Prediction
+                    <i class="bi bi-cpu-fill me-2"></i> Compute ML Continuation Prediction
                 </button>
             </div>
         </form>
