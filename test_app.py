@@ -202,7 +202,7 @@ class HigherEducationSystemTestSuite(unittest.TestCase):
         # Home
         res = self.client.get('/')
         self.assertEqual(res.status_code, 200)
-        self.assertIn(b'AI-Based Higher Education Continuation', res.data)
+        self.assertIn(b'Predictive Analysis of Factors Influencing Students Higher Education Attainment Using Machine Learning', res.data)
 
         # Student Registration Form
         res = self.client.get('/student/register')
